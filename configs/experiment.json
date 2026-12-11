@@ -1,0 +1,81 @@
+{
+  "sample_rate_hz": 360,
+  "native_window_samples": 512,
+  "continuous_window_seconds": 10,
+  "ola_hop_samples": 256,
+  "original_qt_continuous_noise": [
+    0.5,
+    1.0,
+    1.5
+  ],
+  "qt_low_noise": [
+    0.0,
+    0.1,
+    0.2,
+    0.5
+  ],
+  "ptbxl_noise": [
+    0.5,
+    1.0
+  ],
+  "qrs_spectrum": {
+    "samples_before_r": 22,
+    "samples_after_r": 29,
+    "fft_points": 512,
+    "bands_hz": [
+      [
+        5,
+        15
+      ],
+      [
+        15,
+        25
+      ],
+      [
+        5,
+        25
+      ],
+      [
+        7,
+        25
+      ],
+      [
+        25,
+        40
+      ]
+    ]
+  },
+  "classical_filters": [
+    "FIR (depo)",
+    "IIR (depo)",
+    "FIR-0.67 sıfır faz"
+  ],
+  "neural_seeds": [
+    1,
+    2,
+    3
+  ],
+  "diffusion": {
+    "checkpoint_seed": 1,
+    "ensemble_size": 10,
+    "benchmark_base_seed": 1001,
+    "matched_controls_base_seed": 20261211,
+    "matched_controls_fp16": true
+  },
+  "window_split_seed": 1,
+  "qt_original_record_bootstrap": {
+    "replicates": 2000,
+    "seed": 0
+  },
+  "followup_bootstrap": {
+    "replicates": 4000,
+    "seed": 20261211,
+    "qt_cluster": "record",
+    "ptbxl_cluster": "patient"
+  },
+  "ptb_joint_cohort_clusters": true,
+  "component_bootstrap": {
+    "replicates": 4000,
+    "seed": 20261211
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "Figure_01": "workflow schematic redrawn from the documented protocol",
+  "Figure_02": "offline archive only (individual ECG traces)",
+  "Figure_03": "Historical/fig3_k_distributions",
+  "Figure_04": "Historical_Figure_4_QRS_response",
+  "Figure_05": "A1_gain_vs_noise",
+  "Figure_06": "A1_frequency_response",
+  "Figure_07": "A2_amplitude_residual_plot",
+  "Figure_08": "A3_before_after",
+  "Figure_09": "A5_clinical_tradeoff",
+  "Figure_10": "A6_classical_pareto",
+  "Figure_S01": "Historical_S1_lag_effect",
+  "Figure_S02": "Historical_S2_SSD_bands",
+  "Figure_S03": "Historical_S3_frequency_weighted_loss",
+  "Figure_S04": "Historical_S4_PTB_gain",
+  "Figure_S05": "Historical_S5_clinical_reference",
+  "Figure_S06": "Historical_S6_correction_gain",
+  "Figure_S07": "Historical_S7_correction_response",
+  "Figure_S08": "Historical/ptbxl_lvh_class_a05",
+  "Figure_S09": "Historical/ptbxl_non-lvh_class_a05"
+}

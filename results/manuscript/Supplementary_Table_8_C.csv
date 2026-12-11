@@ -1,0 +1,49 @@
+Cohort / a,Criterion,Model,Historical Holm p,Patient Holm p archival family,Patient Holm p current family
+LVH / 0.5,Sokolow–Lyon,Vanilla L,9e-95,0.0120,0.0360
+LVH / 0.5,Sokolow–Lyon,Vanilla NL,0.0001,0.0120,0.0360
+LVH / 0.5,Sokolow–Lyon,Multibranch LANL,1e-16,0.0120,0.0360
+LVH / 0.5,Sokolow–Lyon,DeepFilter,1.7e-26,0.0120,0.0360
+LVH / 0.5,Cornell,Vanilla L,5.4e-86,0.0120,0.0360
+LVH / 0.5,Cornell,Vanilla NL,1.3e-28,0.0120,0.0360
+LVH / 0.5,Cornell,Multibranch LANL,4.6e-28,0.0120,0.0360
+LVH / 0.5,Cornell,DeepFilter,1.9e-42,0.0120,0.0360
+LVH / 0.5,Low limb-lead voltage,Vanilla L,0.0449,0.0577,0.1925
+LVH / 0.5,Low limb-lead voltage,Vanilla NL,0.7500,0.8025,1.0000
+LVH / 0.5,Low limb-lead voltage,Multibranch LANL,0.0449,0.0420,0.1312
+LVH / 0.5,Low limb-lead voltage,DeepFilter,0.2656,0.2639,0.8798
+LVH / 1.0,Sokolow–Lyon,Vanilla L,2.8e-89,0.0120,0.0360
+LVH / 1.0,Sokolow–Lyon,Vanilla NL,0.6941,0.6268,1.0000
+LVH / 1.0,Sokolow–Lyon,Multibranch LANL,2.5e-08,0.0120,0.0360
+LVH / 1.0,Sokolow–Lyon,DeepFilter,2.4e-16,0.0120,0.0360
+LVH / 1.0,Cornell,Vanilla L,3.6e-79,0.0120,0.0360
+LVH / 1.0,Cornell,Vanilla NL,1.1e-30,0.0120,0.0360
+LVH / 1.0,Cornell,Multibranch LANL,5.6e-26,0.0120,0.0360
+LVH / 1.0,Cornell,DeepFilter,9.9e-40,0.0120,0.0360
+LVH / 1.0,Low limb-lead voltage,Vanilla L,0.1484,0.1235,0.4354
+LVH / 1.0,Low limb-lead voltage,Vanilla NL,0.7500,0.8025,1.0000
+LVH / 1.0,Low limb-lead voltage,Multibranch LANL,0.0234,0.0420,0.1312
+LVH / 1.0,Low limb-lead voltage,DeepFilter,0.2656,0.2337,0.7698
+No LVH / 0.5,Sokolow–Lyon,Vanilla L,0.0012,0.0120,0.0360
+No LVH / 0.5,Sokolow–Lyon,Vanilla NL,0.7500,0.6898,1.0000
+No LVH / 0.5,Sokolow–Lyon,Multibranch LANL,0.4375,0.5179,1.0000
+No LVH / 0.5,Sokolow–Lyon,DeepFilter,0.0332,0.0340,0.1140
+No LVH / 0.5,Cornell,Vanilla L,4.3e-14,0.0120,0.0360
+No LVH / 0.5,Cornell,Vanilla NL,0.0141,0.0190,0.0615
+No LVH / 0.5,Cornell,Multibranch LANL,0.0025,0.0190,0.0615
+No LVH / 0.5,Cornell,DeepFilter,1.3e-06,0.0120,0.0360
+No LVH / 0.5,Low limb-lead voltage,Vanilla L,0.0088,0.0240,0.0780
+No LVH / 0.5,Low limb-lead voltage,Vanilla NL,0.1484,0.1350,0.5109
+No LVH / 0.5,Low limb-lead voltage,Multibranch LANL,2.2e-05,0.0120,0.0360
+No LVH / 0.5,Low limb-lead voltage,DeepFilter,0.0977,0.1210,0.4179
+No LVH / 1.0,Sokolow–Lyon,Vanilla L,0.0044,0.0262,0.0877
+No LVH / 1.0,Sokolow–Lyon,Vanilla NL,1.0000,1.0000,1.0000
+No LVH / 1.0,Sokolow–Lyon,Multibranch LANL,0.4375,0.5179,1.0000
+No LVH / 1.0,Sokolow–Lyon,DeepFilter,0.0332,0.0495,0.1680
+No LVH / 1.0,Cornell,Vanilla L,4.3e-14,0.0120,0.0360
+No LVH / 1.0,Cornell,Vanilla NL,1e-05,0.0120,0.0360
+No LVH / 1.0,Cornell,Multibranch LANL,0.0001,0.0120,0.0360
+No LVH / 1.0,Cornell,DeepFilter,3.3e-07,0.0120,0.0360
+No LVH / 1.0,Low limb-lead voltage,Vanilla L,0.0003,0.0120,0.0360
+No LVH / 1.0,Low limb-lead voltage,Vanilla NL,0.0151,0.0180,0.0555
+No LVH / 1.0,Low limb-lead voltage,Multibranch LANL,1.4e-06,0.0120,0.0360
+No LVH / 1.0,Low limb-lead voltage,DeepFilter,0.0088,0.0120,0.0360

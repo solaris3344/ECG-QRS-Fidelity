@@ -1,0 +1,6 @@
+﻿study,setting,reported_focus,additional_focus_of_this_study
+Lenis et al. [21],Five BW filtering methods on simulated ischemic ECG,ST preservation and distortion,QRS gain and paired voltage-criterion outcomes on QTDB/PTB-XL
+Romero et al. [7],Deep and classical filters on the QT Database,"SSD, MAD, PRD and cosine similarity",Frozen-head comparisons on clean inputs and a full QRS projection decomposition
+Li et al. [11],Conditional score-based diffusion denoising,Standard waveform errors and heart-rate estimation,Estimated QRS-band response and post-processing comparison
+Hu et al. [22],Lightweight U-Net and noise localization on varying signal lengths,Noise-specific RMSE and noise localization,QRS-specific energy errors and fixed voltage-criterion agreement
+Wang et al. [23],Multiscale residual attention network for ECG denoising,Waveform denoising across noise levels,Explicit gain calibration versus a scalar control and paired voltage criteria

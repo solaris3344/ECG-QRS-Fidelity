@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "study": "Frequency-Dependent QRS Attenuation in Deep ECG Baseline Wander Removal",
+  "manuscript_sha256": "133aa6f506b6e3159268efbb3a4479b01218cf877a104c5d9ba4cc80d6e6c66b",
+  "qt_native_window_counts": {
+    "fitting": 50401,
+    "validation": 21601,
+    "test": 13316,
+    "matched_controls": 376
+  },
+  "qt_continuous_segment_counts": {
+    "original": 108,
+    "matched_controls": 36
+  },
+  "ptbxl_cohort_aggregate_counts": {
+    "lvh_statement": 1720,
+    "no_lvh_statement": 997,
+    "patients_lvh_statement": 1571,
+    "patients_no_lvh_statement": 988,
+    "patients_in_both": 11
+  },
+  "noise_protocol": "NSTDB channel one first half for model development and channel two second half for evaluation.",
+  "confidence_intervals": "4000 bootstrap draws. QT clusters by record. PTB-XL clusters by patient.",
+  "protocol_configuration": "configs/experiment.json",
+  "checkpoint_inventory": "configs/checkpoints.json",
+  "source_datasets": {
+    "QTDB": "https://physionet.org/content/qtdb/1.0.0/",
+    "NSTDB": "https://physionet.org/content/nstdb/1.0.0/",
+    "PTB-XL": "https://physionet.org/content/ptb-xl/1.0.3/",
+    "PTB-XL+": "https://physionet.org/content/ptb-xl-plus/1.0.1/"
+  }
+}

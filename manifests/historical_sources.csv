@@ -1,0 +1,22 @@
+display,archive_input,role
+Benchmark reproduction,results/robust_v2/stageB.json,Benchmark summary and original metric comparison
+Benchmark reproduction,results/robust_v2/B_i_seg_by_seed.csv,Native per-seed segment metrics
+Benchmark reproduction,results/robust_v2/B_ii_seg_by_seed.csv,Continuous per-seed segment metrics
+Table 1 / Figures 2 and 3,results/robust_v2/stageB.json,Main benchmark gain and errors
+Table 1 / Figures 2 and 3,results/robust_v2/stageC1.json,DeScoD-ECG metrics
+Table 1 / Figures 2 and 3,results/robust_v2/B_i_beats_by_seed.csv,Native gain distributions
+Table 1 / Figures 2 and 3,results/robust_v2/B_ii_beats_by_seed.csv,Continuous gain distributions
+Table 2 / Figure 4 / Supplementary Figure S1,results/robust_v2/stageC2.json,Empirical QRS response and band estimates
+Table 2 / Figure 4 / Supplementary Figure S1,results/robust_v2/stageC_close_curves.json,Integer-lag and power-ratio response curves
+Table 3 / Supplementary Figure S2,results/robust_v2/stageC_oracle.json,Oracle SSD comparison
+Table 3 / Supplementary Figure S2,results/robust_v2/stageC_close.json,Frequency-resolved whole-window error
+Supplementary Figure S3,results/strengthen/stage2_selection.json,Validation loss-weight comparisons
+Supplementary Figure S3,results/strengthen/stage2_results.json,Historical frequency-weighted DeepFilter comparison
+Tables 4 and 5 / Supplementary Figures S4 and S5,results/strengthen/ptbxl_s2_results.json,Historical PTB-XL statistics and wavelet sensitivity
+Tables 4 and 5 / Supplementary Figures S4 and S5,results/strengthen/ptbxl_s2_posthoc_results.json,Historical voltage component and reclassification results
+Tables 4 and 5 / Supplementary Figures S4 and S5,results/strengthen/ptbxl_s2_record_audit.csv,PTB-XL matching and eligibility records
+Table 6 / Supplementary Figures S6 and S7,results/strengthen2/filter_selection.json,Validation-only filter designs and coefficients
+Table 6 / Supplementary Figures S6 and S7,results/strengthen2/qt_correction_results.json,Frozen correction QT benchmark
+Table 7 / Supplementary Figures S8 and S9,results/strengthen2/ptbxl_lvh_results.json,PTB-XL original LVH cohort statistics
+Table 7 / Supplementary Figures S8 and S9,results/strengthen2/ptbxl_non-lvh_results.json,PTB-XL original cohort without LVH statement
+Table 7 / Supplementary Figures S8 and S9,results/strengthen2/ptbxl_cohort_differences.json,Historical record-level comparison between cohorts

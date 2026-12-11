@@ -1,0 +1,313 @@
+cohort,noise,criterion,model,variant,n_records,patients,n_reference_positive,n_reference_negative,n_positive_to_negative,n_negative_to_positive,n_total,net_positive,corrected_disagreements,new_disagreements
+LVH,0.5,Sokolow-Lyon,Zero-phase FIR (0.67 Hz),Uncorrected,1720,1571,639,1081,20,15,35,-5,0,0
+LVH,0.5,Sokolow-Lyon,Vanilla L,Uncorrected,1720,1571,639,1081,339,10,349,-329,0,0
+LVH,0.5,Sokolow-Lyon,Vanilla L,Global,1720,1571,639,1081,167,23,190,-144,174,15
+LVH,0.5,Sokolow-Lyon,Vanilla NL,Uncorrected,1720,1571,639,1081,59,227,286,168,0,0
+LVH,0.5,Sokolow-Lyon,Vanilla NL,Global,1720,1571,639,1081,35,275,310,240,30,54
+LVH,0.5,Sokolow-Lyon,LANL,Uncorrected,1720,1571,639,1081,110,229,339,119,0,0
+LVH,0.5,Sokolow-Lyon,LANL,Global,1720,1571,639,1081,23,331,354,308,89,104
+LVH,0.5,Sokolow-Lyon,DeepFilter,Uncorrected,1720,1571,639,1081,145,152,297,7,0,0
+LVH,0.5,Sokolow-Lyon,DeepFilter,Global,1720,1571,639,1081,38,252,290,214,107,100
+LVH,0.5,Sokolow-Lyon,Vanilla L,Scalar,1720,1571,639,1081,264,17,281,-247,75,7
+LVH,0.5,Sokolow-Lyon,Vanilla NL,Scalar,1720,1571,639,1081,53,250,303,197,6,23
+LVH,0.5,Sokolow-Lyon,LANL,Scalar,1720,1571,639,1081,43,321,364,278,67,92
+LVH,0.5,Sokolow-Lyon,DeepFilter,Scalar,1720,1571,639,1081,64,223,287,159,81,71
+LVH,0.5,Sokolow-Lyon,Noisy,Noisy,1720,1571,639,1081,21,19,40,-2,0,0
+LVH,0.5,Sokolow-Lyon,Vanilla L,Scalar-gated,1720,1571,639,1081,272,16,288,-256,68,7
+LVH,0.5,Sokolow-Lyon,Vanilla L,Phase-locked,1720,1571,639,1081,17,29,46,12,329,26
+LVH,0.5,Sokolow-Lyon,Vanilla L,QRS-gated,1720,1571,639,1081,170,23,193,-147,171,15
+LVH,0.5,Sokolow-Lyon,Vanilla NL,Scalar-gated,1720,1571,639,1081,54,247,301,193,7,22
+LVH,0.5,Sokolow-Lyon,Vanilla NL,Phase-locked,1720,1571,639,1081,13,37,50,24,257,21
+LVH,0.5,Sokolow-Lyon,Vanilla NL,QRS-gated,1720,1571,639,1081,36,273,309,237,29,52
+LVH,0.5,Sokolow-Lyon,LANL,Scalar-gated,1720,1571,639,1081,44,315,359,271,66,86
+LVH,0.5,Sokolow-Lyon,LANL,Phase-locked,1720,1571,639,1081,12,43,55,31,302,18
+LVH,0.5,Sokolow-Lyon,LANL,QRS-gated,1720,1571,639,1081,25,317,342,292,92,95
+LVH,0.5,Sokolow-Lyon,DeepFilter,Scalar-gated,1720,1571,639,1081,62,222,284,160,83,70
+LVH,0.5,Sokolow-Lyon,DeepFilter,Phase-locked,1720,1571,639,1081,11,30,41,19,278,22
+LVH,0.5,Sokolow-Lyon,DeepFilter,QRS-gated,1720,1571,639,1081,41,249,290,208,104,97
+LVH,0.5,Cornell,Zero-phase FIR (0.67 Hz),Uncorrected,1720,1571,551,1169,10,10,20,0,0,0
+LVH,0.5,Cornell,Vanilla L,Uncorrected,1720,1571,551,1169,306,21,327,-285,0,0
+LVH,0.5,Cornell,Vanilla L,Global,1720,1571,551,1169,208,27,235,-181,99,7
+LVH,0.5,Cornell,Vanilla NL,Uncorrected,1720,1571,551,1169,124,81,205,-43,0,0
+LVH,0.5,Cornell,Vanilla NL,Global,1720,1571,551,1169,99,90,189,-9,26,10
+LVH,0.5,Cornell,LANL,Uncorrected,1720,1571,551,1169,122,92,214,-30,0,0
+LVH,0.5,Cornell,LANL,Global,1720,1571,551,1169,42,107,149,65,80,15
+LVH,0.5,Cornell,DeepFilter,Uncorrected,1720,1571,551,1169,172,79,251,-93,0,0
+LVH,0.5,Cornell,DeepFilter,Global,1720,1571,551,1169,95,86,181,-9,77,7
+LVH,0.5,Cornell,Vanilla L,Scalar,1720,1571,551,1169,267,22,289,-245,39,1
+LVH,0.5,Cornell,Vanilla NL,Scalar,1720,1571,551,1169,120,85,205,-35,4,4
+LVH,0.5,Cornell,LANL,Scalar,1720,1571,551,1169,56,111,167,55,66,19
+LVH,0.5,Cornell,DeepFilter,Scalar,1720,1571,551,1169,109,87,196,-22,63,8
+LVH,0.5,Cornell,Noisy,Noisy,1720,1571,551,1169,12,10,22,-2,0,0
+LVH,0.5,Cornell,Vanilla L,Scalar-gated,1720,1571,551,1169,268,21,289,-247,39,1
+LVH,0.5,Cornell,Vanilla L,Phase-locked,1720,1571,551,1169,10,23,33,13,310,16
+LVH,0.5,Cornell,Vanilla L,QRS-gated,1720,1571,551,1169,208,25,233,-183,99,5
+LVH,0.5,Cornell,Vanilla NL,Scalar-gated,1720,1571,551,1169,120,85,205,-35,4,4
+LVH,0.5,Cornell,Vanilla NL,Phase-locked,1720,1571,551,1169,9,34,43,25,170,8
+LVH,0.5,Cornell,Vanilla NL,QRS-gated,1720,1571,551,1169,99,90,189,-9,26,10
+LVH,0.5,Cornell,LANL,Scalar-gated,1720,1571,551,1169,55,107,162,52,68,16
+LVH,0.5,Cornell,LANL,Phase-locked,1720,1571,551,1169,8,28,36,20,186,8
+LVH,0.5,Cornell,LANL,QRS-gated,1720,1571,551,1169,44,106,150,62,80,16
+LVH,0.5,Cornell,DeepFilter,Scalar-gated,1720,1571,551,1169,109,88,197,-21,63,9
+LVH,0.5,Cornell,DeepFilter,Phase-locked,1720,1571,551,1169,9,15,24,6,233,6
+LVH,0.5,Cornell,DeepFilter,QRS-gated,1720,1571,551,1169,96,86,182,-10,76,7
+LVH,0.5,Low limb-lead voltage,Zero-phase FIR (0.67 Hz),Uncorrected,1720,1571,15,1705,1,0,1,-1,0,0
+LVH,0.5,Low limb-lead voltage,Vanilla L,Uncorrected,1720,1571,15,1705,0,10,10,10,0,0
+LVH,0.5,Low limb-lead voltage,Vanilla L,Global,1720,1571,15,1705,0,6,6,6,4,0
+LVH,0.5,Low limb-lead voltage,Vanilla NL,Uncorrected,1720,1571,15,1705,0,5,5,5,0,0
+LVH,0.5,Low limb-lead voltage,Vanilla NL,Global,1720,1571,15,1705,0,3,3,3,2,0
+LVH,0.5,Low limb-lead voltage,LANL,Uncorrected,1720,1571,15,1705,0,10,10,10,0,0
+LVH,0.5,Low limb-lead voltage,LANL,Global,1720,1571,15,1705,0,10,10,10,0,0
+LVH,0.5,Low limb-lead voltage,DeepFilter,Uncorrected,1720,1571,15,1705,0,7,7,7,0,0
+LVH,0.5,Low limb-lead voltage,DeepFilter,Global,1720,1571,15,1705,0,6,6,6,1,0
+LVH,0.5,Low limb-lead voltage,Vanilla L,Scalar,1720,1571,15,1705,0,8,8,8,2,0
+LVH,0.5,Low limb-lead voltage,Vanilla NL,Scalar,1720,1571,15,1705,0,5,5,5,0,0
+LVH,0.5,Low limb-lead voltage,LANL,Scalar,1720,1571,15,1705,1,8,9,7,2,1
+LVH,0.5,Low limb-lead voltage,DeepFilter,Scalar,1720,1571,15,1705,0,6,6,6,1,0
+LVH,0.5,Low limb-lead voltage,Noisy,Noisy,1720,1571,15,1705,1,1,2,0,0,0
+LVH,0.5,Low limb-lead voltage,Vanilla L,Scalar-gated,1720,1571,15,1705,0,8,8,8,2,0
+LVH,0.5,Low limb-lead voltage,Vanilla L,Phase-locked,1720,1571,15,1705,0,1,1,1,9,0
+LVH,0.5,Low limb-lead voltage,Vanilla L,QRS-gated,1720,1571,15,1705,0,6,6,6,4,0
+LVH,0.5,Low limb-lead voltage,Vanilla NL,Scalar-gated,1720,1571,15,1705,0,5,5,5,0,0
+LVH,0.5,Low limb-lead voltage,Vanilla NL,Phase-locked,1720,1571,15,1705,0,1,1,1,5,1
+LVH,0.5,Low limb-lead voltage,Vanilla NL,QRS-gated,1720,1571,15,1705,0,3,3,3,2,0
+LVH,0.5,Low limb-lead voltage,LANL,Scalar-gated,1720,1571,15,1705,0,8,8,8,2,0
+LVH,0.5,Low limb-lead voltage,LANL,Phase-locked,1720,1571,15,1705,1,1,2,0,10,2
+LVH,0.5,Low limb-lead voltage,LANL,QRS-gated,1720,1571,15,1705,0,10,10,10,0,0
+LVH,0.5,Low limb-lead voltage,DeepFilter,Scalar-gated,1720,1571,15,1705,0,6,6,6,1,0
+LVH,0.5,Low limb-lead voltage,DeepFilter,Phase-locked,1720,1571,15,1705,1,0,1,-1,7,1
+LVH,0.5,Low limb-lead voltage,DeepFilter,QRS-gated,1720,1571,15,1705,0,6,6,6,1,0
+LVH,1.0,Sokolow-Lyon,Zero-phase FIR (0.67 Hz),Uncorrected,1720,1571,639,1081,49,19,68,-30,0,0
+LVH,1.0,Sokolow-Lyon,Vanilla L,Uncorrected,1720,1571,639,1081,356,15,371,-341,0,0
+LVH,1.0,Sokolow-Lyon,Vanilla L,Global,1720,1571,639,1081,180,30,210,-150,183,22
+LVH,1.0,Sokolow-Lyon,Vanilla NL,Uncorrected,1720,1571,639,1081,71,233,304,162,0,0
+LVH,1.0,Sokolow-Lyon,Vanilla NL,Global,1720,1571,639,1081,42,276,318,234,33,47
+LVH,1.0,Sokolow-Lyon,LANL,Uncorrected,1720,1571,639,1081,120,224,344,104,0,0
+LVH,1.0,Sokolow-Lyon,LANL,Global,1720,1571,639,1081,37,321,358,284,88,102
+LVH,1.0,Sokolow-Lyon,DeepFilter,Uncorrected,1720,1571,639,1081,155,161,316,6,0,0
+LVH,1.0,Sokolow-Lyon,DeepFilter,Global,1720,1571,639,1081,44,244,288,200,111,83
+LVH,1.0,Sokolow-Lyon,Vanilla L,Scalar,1720,1571,639,1081,278,22,300,-256,78,7
+LVH,1.0,Sokolow-Lyon,Vanilla NL,Scalar,1720,1571,639,1081,61,249,310,188,10,16
+LVH,1.0,Sokolow-Lyon,LANL,Scalar,1720,1571,639,1081,51,316,367,265,69,92
+LVH,1.0,Sokolow-Lyon,DeepFilter,Scalar,1720,1571,639,1081,68,223,291,155,87,62
+LVH,1.0,Sokolow-Lyon,Noisy,Noisy,1720,1571,639,1081,51,25,76,-26,0,0
+LVH,1.0,Sokolow-Lyon,Vanilla L,Scalar-gated,1720,1571,639,1081,287,20,307,-267,74,10
+LVH,1.0,Sokolow-Lyon,Vanilla L,Phase-locked,1720,1571,639,1081,38,42,80,4,325,34
+LVH,1.0,Sokolow-Lyon,Vanilla L,QRS-gated,1720,1571,639,1081,179,31,210,-148,183,22
+LVH,1.0,Sokolow-Lyon,Vanilla NL,Scalar-gated,1720,1571,639,1081,61,248,309,187,10,15
+LVH,1.0,Sokolow-Lyon,Vanilla NL,Phase-locked,1720,1571,639,1081,32,53,85,21,252,33
+LVH,1.0,Sokolow-Lyon,Vanilla NL,QRS-gated,1720,1571,639,1081,42,274,316,232,32,44
+LVH,1.0,Sokolow-Lyon,LANL,Scalar-gated,1720,1571,639,1081,53,305,358,252,68,82
+LVH,1.0,Sokolow-Lyon,LANL,Phase-locked,1720,1571,639,1081,32,58,90,26,289,35
+LVH,1.0,Sokolow-Lyon,LANL,QRS-gated,1720,1571,639,1081,39,310,349,271,89,94
+LVH,1.0,Sokolow-Lyon,DeepFilter,Scalar-gated,1720,1571,639,1081,69,221,290,152,86,60
+LVH,1.0,Sokolow-Lyon,DeepFilter,Phase-locked,1720,1571,639,1081,34,39,73,5,280,37
+LVH,1.0,Sokolow-Lyon,DeepFilter,QRS-gated,1720,1571,639,1081,45,240,285,195,110,79
+LVH,1.0,Cornell,Zero-phase FIR (0.67 Hz),Uncorrected,1720,1571,551,1169,22,23,45,1,0,0
+LVH,1.0,Cornell,Vanilla L,Uncorrected,1720,1571,551,1169,305,20,325,-285,0,0
+LVH,1.0,Cornell,Vanilla L,Global,1720,1571,551,1169,218,23,241,-195,89,5
+LVH,1.0,Cornell,Vanilla NL,Uncorrected,1720,1571,551,1169,154,83,237,-71,0,0
+LVH,1.0,Cornell,Vanilla NL,Global,1720,1571,551,1169,127,89,216,-38,30,9
+LVH,1.0,Cornell,LANL,Uncorrected,1720,1571,551,1169,141,93,234,-48,0,0
+LVH,1.0,Cornell,LANL,Global,1720,1571,551,1169,63,108,171,45,79,16
+LVH,1.0,Cornell,DeepFilter,Uncorrected,1720,1571,551,1169,189,79,268,-110,0,0
+LVH,1.0,Cornell,DeepFilter,Global,1720,1571,551,1169,108,86,194,-22,81,7
+LVH,1.0,Cornell,Vanilla L,Scalar,1720,1571,551,1169,269,20,289,-249,36,0
+LVH,1.0,Cornell,Vanilla NL,Scalar,1720,1571,551,1169,144,87,231,-57,10,4
+LVH,1.0,Cornell,LANL,Scalar,1720,1571,551,1169,72,108,180,36,69,15
+LVH,1.0,Cornell,DeepFilter,Scalar,1720,1571,551,1169,125,84,209,-41,64,5
+LVH,1.0,Cornell,Noisy,Noisy,1720,1571,551,1169,21,24,45,3,0,0
+LVH,1.0,Cornell,Vanilla L,Scalar-gated,1720,1571,551,1169,270,17,287,-253,38,0
+LVH,1.0,Cornell,Vanilla L,Phase-locked,1720,1571,551,1169,18,30,48,12,298,21
+LVH,1.0,Cornell,Vanilla L,QRS-gated,1720,1571,551,1169,215,22,237,-193,92,4
+LVH,1.0,Cornell,Vanilla NL,Scalar-gated,1720,1571,551,1169,145,87,232,-58,9,4
+LVH,1.0,Cornell,Vanilla NL,Phase-locked,1720,1571,551,1169,13,44,57,31,200,20
+LVH,1.0,Cornell,Vanilla NL,QRS-gated,1720,1571,551,1169,130,89,219,-41,29,11
+LVH,1.0,Cornell,LANL,Scalar-gated,1720,1571,551,1169,72,107,179,35,70,15
+LVH,1.0,Cornell,LANL,Phase-locked,1720,1571,551,1169,11,43,54,32,197,17
+LVH,1.0,Cornell,LANL,QRS-gated,1720,1571,551,1169,63,106,169,43,80,15
+LVH,1.0,Cornell,DeepFilter,Scalar-gated,1720,1571,551,1169,126,85,211,-41,63,6
+LVH,1.0,Cornell,DeepFilter,Phase-locked,1720,1571,551,1169,13,27,40,14,245,17
+LVH,1.0,Cornell,DeepFilter,QRS-gated,1720,1571,551,1169,110,85,195,-25,79,6
+LVH,1.0,Low limb-lead voltage,Zero-phase FIR (0.67 Hz),Uncorrected,1720,1571,15,1705,1,1,2,0,0,0
+LVH,1.0,Low limb-lead voltage,Vanilla L,Uncorrected,1720,1571,15,1705,0,9,9,9,0,0
+LVH,1.0,Low limb-lead voltage,Vanilla L,Global,1720,1571,15,1705,0,6,6,6,3,0
+LVH,1.0,Low limb-lead voltage,Vanilla NL,Uncorrected,1720,1571,15,1705,0,6,6,6,0,0
+LVH,1.0,Low limb-lead voltage,Vanilla NL,Global,1720,1571,15,1705,0,4,4,4,2,0
+LVH,1.0,Low limb-lead voltage,LANL,Uncorrected,1720,1571,15,1705,0,12,12,12,0,0
+LVH,1.0,Low limb-lead voltage,LANL,Global,1720,1571,15,1705,0,9,9,9,3,0
+LVH,1.0,Low limb-lead voltage,DeepFilter,Uncorrected,1720,1571,15,1705,0,8,8,8,0,0
+LVH,1.0,Low limb-lead voltage,DeepFilter,Global,1720,1571,15,1705,0,6,6,6,2,0
+LVH,1.0,Low limb-lead voltage,Vanilla L,Scalar,1720,1571,15,1705,0,8,8,8,1,0
+LVH,1.0,Low limb-lead voltage,Vanilla NL,Scalar,1720,1571,15,1705,0,6,6,6,0,0
+LVH,1.0,Low limb-lead voltage,LANL,Scalar,1720,1571,15,1705,1,9,10,8,3,1
+LVH,1.0,Low limb-lead voltage,DeepFilter,Scalar,1720,1571,15,1705,0,6,6,6,2,0
+LVH,1.0,Low limb-lead voltage,Noisy,Noisy,1720,1571,15,1705,1,0,1,-1,0,0
+LVH,1.0,Low limb-lead voltage,Vanilla L,Scalar-gated,1720,1571,15,1705,0,8,8,8,1,0
+LVH,1.0,Low limb-lead voltage,Vanilla L,Phase-locked,1720,1571,15,1705,1,2,3,1,7,1
+LVH,1.0,Low limb-lead voltage,Vanilla L,QRS-gated,1720,1571,15,1705,0,6,6,6,3,0
+LVH,1.0,Low limb-lead voltage,Vanilla NL,Scalar-gated,1720,1571,15,1705,0,6,6,6,0,0
+LVH,1.0,Low limb-lead voltage,Vanilla NL,Phase-locked,1720,1571,15,1705,1,2,3,1,5,2
+LVH,1.0,Low limb-lead voltage,Vanilla NL,QRS-gated,1720,1571,15,1705,0,5,5,5,1,0
+LVH,1.0,Low limb-lead voltage,LANL,Scalar-gated,1720,1571,15,1705,1,9,10,8,3,1
+LVH,1.0,Low limb-lead voltage,LANL,Phase-locked,1720,1571,15,1705,1,2,3,1,10,1
+LVH,1.0,Low limb-lead voltage,LANL,QRS-gated,1720,1571,15,1705,0,9,9,9,3,0
+LVH,1.0,Low limb-lead voltage,DeepFilter,Scalar-gated,1720,1571,15,1705,0,6,6,6,2,0
+LVH,1.0,Low limb-lead voltage,DeepFilter,Phase-locked,1720,1571,15,1705,1,1,2,0,7,1
+LVH,1.0,Low limb-lead voltage,DeepFilter,QRS-gated,1720,1571,15,1705,0,6,6,6,2,0
+Non-LVH,0.5,Sokolow-Lyon,Zero-phase FIR (0.67 Hz),Uncorrected,997,988,20,977,0,0,0,0,0,0
+Non-LVH,0.5,Sokolow-Lyon,Vanilla L,Uncorrected,997,988,20,977,16,1,17,-15,0,0
+Non-LVH,0.5,Sokolow-Lyon,Vanilla L,Global,997,988,20,977,10,1,11,-9,6,0
+Non-LVH,0.5,Sokolow-Lyon,Vanilla NL,Uncorrected,997,988,20,977,6,9,15,3,0,0
+Non-LVH,0.5,Sokolow-Lyon,Vanilla NL,Global,997,988,20,977,4,16,20,12,2,7
+Non-LVH,0.5,Sokolow-Lyon,LANL,Uncorrected,997,988,20,977,7,9,16,2,0,0
+Non-LVH,0.5,Sokolow-Lyon,LANL,Global,997,988,20,977,1,22,23,21,6,13
+Non-LVH,0.5,Sokolow-Lyon,DeepFilter,Uncorrected,997,988,20,977,11,7,18,-4,0,0
+Non-LVH,0.5,Sokolow-Lyon,DeepFilter,Global,997,988,20,977,7,13,20,6,4,6
+Non-LVH,0.5,Sokolow-Lyon,Vanilla L,Scalar,997,988,20,977,15,1,16,-14,1,0
+Non-LVH,0.5,Sokolow-Lyon,Vanilla NL,Scalar,997,988,20,977,5,10,15,5,1,1
+Non-LVH,0.5,Sokolow-Lyon,LANL,Scalar,997,988,20,977,1,22,23,21,6,13
+Non-LVH,0.5,Sokolow-Lyon,DeepFilter,Scalar,997,988,20,977,8,10,18,2,3,3
+Non-LVH,0.5,Sokolow-Lyon,Noisy,Noisy,997,988,20,977,2,1,3,-1,0,0
+Non-LVH,0.5,Sokolow-Lyon,Vanilla L,Scalar-gated,997,988,20,977,15,1,16,-14,1,0
+Non-LVH,0.5,Sokolow-Lyon,Vanilla L,Phase-locked,997,988,20,977,1,2,3,1,15,1
+Non-LVH,0.5,Sokolow-Lyon,Vanilla L,QRS-gated,997,988,20,977,10,1,11,-9,6,0
+Non-LVH,0.5,Sokolow-Lyon,Vanilla NL,Scalar-gated,997,988,20,977,5,10,15,5,1,1
+Non-LVH,0.5,Sokolow-Lyon,Vanilla NL,Phase-locked,997,988,20,977,0,3,3,3,15,3
+Non-LVH,0.5,Sokolow-Lyon,Vanilla NL,QRS-gated,997,988,20,977,4,16,20,12,2,7
+Non-LVH,0.5,Sokolow-Lyon,LANL,Scalar-gated,997,988,20,977,2,21,23,19,5,12
+Non-LVH,0.5,Sokolow-Lyon,LANL,Phase-locked,997,988,20,977,0,3,3,3,14,1
+Non-LVH,0.5,Sokolow-Lyon,LANL,QRS-gated,997,988,20,977,1,20,21,19,6,11
+Non-LVH,0.5,Sokolow-Lyon,DeepFilter,Scalar-gated,997,988,20,977,8,10,18,2,3,3
+Non-LVH,0.5,Sokolow-Lyon,DeepFilter,Phase-locked,997,988,20,977,0,3,3,3,16,1
+Non-LVH,0.5,Sokolow-Lyon,DeepFilter,QRS-gated,997,988,20,977,7,13,20,6,4,6
+Non-LVH,0.5,Cornell,Zero-phase FIR (0.67 Hz),Uncorrected,997,988,83,914,3,3,6,0,0,0
+Non-LVH,0.5,Cornell,Vanilla L,Uncorrected,997,988,83,914,54,3,57,-51,0,0
+Non-LVH,0.5,Cornell,Vanilla L,Global,997,988,83,914,46,4,50,-42,9,2
+Non-LVH,0.5,Cornell,Vanilla NL,Uncorrected,997,988,83,914,19,17,36,-2,0,0
+Non-LVH,0.5,Cornell,Vanilla NL,Global,997,988,83,914,15,18,33,3,4,1
+Non-LVH,0.5,Cornell,LANL,Uncorrected,997,988,83,914,22,19,41,-3,0,0
+Non-LVH,0.5,Cornell,LANL,Global,997,988,83,914,7,24,31,17,17,7
+Non-LVH,0.5,Cornell,DeepFilter,Uncorrected,997,988,83,914,29,14,43,-15,0,0
+Non-LVH,0.5,Cornell,DeepFilter,Global,997,988,83,914,13,20,33,7,16,6
+Non-LVH,0.5,Cornell,Vanilla L,Scalar,997,988,83,914,50,5,55,-45,4,2
+Non-LVH,0.5,Cornell,Vanilla NL,Scalar,997,988,83,914,17,17,34,0,2,0
+Non-LVH,0.5,Cornell,LANL,Scalar,997,988,83,914,9,26,35,17,13,7
+Non-LVH,0.5,Cornell,DeepFilter,Scalar,997,988,83,914,17,20,37,3,12,6
+Non-LVH,0.5,Cornell,Noisy,Noisy,997,988,83,914,3,3,6,0,0,0
+Non-LVH,0.5,Cornell,Vanilla L,Scalar-gated,997,988,83,914,51,5,56,-46,3,2
+Non-LVH,0.5,Cornell,Vanilla L,Phase-locked,997,988,83,914,3,2,5,-1,53,1
+Non-LVH,0.5,Cornell,Vanilla L,QRS-gated,997,988,83,914,46,5,51,-41,8,2
+Non-LVH,0.5,Cornell,Vanilla NL,Scalar-gated,997,988,83,914,18,17,35,-1,1,0
+Non-LVH,0.5,Cornell,Vanilla NL,Phase-locked,997,988,83,914,2,6,8,4,31,3
+Non-LVH,0.5,Cornell,Vanilla NL,QRS-gated,997,988,83,914,14,18,32,4,5,1
+Non-LVH,0.5,Cornell,LANL,Scalar-gated,997,988,83,914,9,26,35,17,13,7
+Non-LVH,0.5,Cornell,LANL,Phase-locked,997,988,83,914,3,8,11,5,35,5
+Non-LVH,0.5,Cornell,LANL,QRS-gated,997,988,83,914,7,23,30,16,18,7
+Non-LVH,0.5,Cornell,DeepFilter,Scalar-gated,997,988,83,914,17,21,38,4,12,7
+Non-LVH,0.5,Cornell,DeepFilter,Phase-locked,997,988,83,914,2,6,8,4,38,3
+Non-LVH,0.5,Cornell,DeepFilter,QRS-gated,997,988,83,914,13,20,33,7,16,6
+Non-LVH,0.5,Low limb-lead voltage,Zero-phase FIR (0.67 Hz),Uncorrected,997,988,29,968,0,2,2,2,0,0
+Non-LVH,0.5,Low limb-lead voltage,Vanilla L,Uncorrected,997,988,29,968,0,15,15,15,0,0
+Non-LVH,0.5,Low limb-lead voltage,Vanilla L,Global,997,988,29,968,0,2,2,2,13,0
+Non-LVH,0.5,Low limb-lead voltage,Vanilla NL,Uncorrected,997,988,29,968,0,10,10,10,0,0
+Non-LVH,0.5,Low limb-lead voltage,Vanilla NL,Global,997,988,29,968,0,7,7,7,3,0
+Non-LVH,0.5,Low limb-lead voltage,LANL,Uncorrected,997,988,29,968,0,24,24,24,0,0
+Non-LVH,0.5,Low limb-lead voltage,LANL,Global,997,988,29,968,0,9,9,9,15,0
+Non-LVH,0.5,Low limb-lead voltage,DeepFilter,Uncorrected,997,988,29,968,0,11,11,11,0,0
+Non-LVH,0.5,Low limb-lead voltage,DeepFilter,Global,997,988,29,968,0,5,5,5,6,0
+Non-LVH,0.5,Low limb-lead voltage,Vanilla L,Scalar,997,988,29,968,0,9,9,9,6,0
+Non-LVH,0.5,Low limb-lead voltage,Vanilla NL,Scalar,997,988,29,968,0,10,10,10,0,0
+Non-LVH,0.5,Low limb-lead voltage,LANL,Scalar,997,988,29,968,0,14,14,14,10,0
+Non-LVH,0.5,Low limb-lead voltage,DeepFilter,Scalar,997,988,29,968,0,7,7,7,4,0
+Non-LVH,0.5,Low limb-lead voltage,Noisy,Noisy,997,988,29,968,0,2,2,2,0,0
+Non-LVH,0.5,Low limb-lead voltage,Vanilla L,Scalar-gated,997,988,29,968,0,9,9,9,6,0
+Non-LVH,0.5,Low limb-lead voltage,Vanilla L,Phase-locked,997,988,29,968,0,1,1,1,14,0
+Non-LVH,0.5,Low limb-lead voltage,Vanilla L,QRS-gated,997,988,29,968,0,2,2,2,13,0
+Non-LVH,0.5,Low limb-lead voltage,Vanilla NL,Scalar-gated,997,988,29,968,0,10,10,10,0,0
+Non-LVH,0.5,Low limb-lead voltage,Vanilla NL,Phase-locked,997,988,29,968,0,1,1,1,9,0
+Non-LVH,0.5,Low limb-lead voltage,Vanilla NL,QRS-gated,997,988,29,968,0,7,7,7,3,0
+Non-LVH,0.5,Low limb-lead voltage,LANL,Scalar-gated,997,988,29,968,0,14,14,14,10,0
+Non-LVH,0.5,Low limb-lead voltage,LANL,Phase-locked,997,988,29,968,0,2,2,2,22,0
+Non-LVH,0.5,Low limb-lead voltage,LANL,QRS-gated,997,988,29,968,0,9,9,9,15,0
+Non-LVH,0.5,Low limb-lead voltage,DeepFilter,Scalar-gated,997,988,29,968,0,6,6,6,5,0
+Non-LVH,0.5,Low limb-lead voltage,DeepFilter,Phase-locked,997,988,29,968,0,2,2,2,9,0
+Non-LVH,0.5,Low limb-lead voltage,DeepFilter,QRS-gated,997,988,29,968,0,5,5,5,6,0
+Non-LVH,1.0,Sokolow-Lyon,Zero-phase FIR (0.67 Hz),Uncorrected,997,988,20,977,1,1,2,0,0,0
+Non-LVH,1.0,Sokolow-Lyon,Vanilla L,Uncorrected,997,988,20,977,15,1,16,-14,0,0
+Non-LVH,1.0,Sokolow-Lyon,Vanilla L,Global,997,988,20,977,9,1,10,-8,6,0
+Non-LVH,1.0,Sokolow-Lyon,Vanilla NL,Uncorrected,997,988,20,977,7,8,15,1,0,0
+Non-LVH,1.0,Sokolow-Lyon,Vanilla NL,Global,997,988,20,977,4,15,19,11,3,7
+Non-LVH,1.0,Sokolow-Lyon,LANL,Uncorrected,997,988,20,977,8,9,17,1,0,0
+Non-LVH,1.0,Sokolow-Lyon,LANL,Global,997,988,20,977,2,20,22,18,6,11
+Non-LVH,1.0,Sokolow-Lyon,DeepFilter,Uncorrected,997,988,20,977,12,6,18,-6,0,0
+Non-LVH,1.0,Sokolow-Lyon,DeepFilter,Global,997,988,20,977,7,14,21,7,5,8
+Non-LVH,1.0,Sokolow-Lyon,Vanilla L,Scalar,997,988,20,977,14,1,15,-13,1,0
+Non-LVH,1.0,Sokolow-Lyon,Vanilla NL,Scalar,997,988,20,977,5,10,15,5,2,2
+Non-LVH,1.0,Sokolow-Lyon,LANL,Scalar,997,988,20,977,2,19,21,17,6,10
+Non-LVH,1.0,Sokolow-Lyon,DeepFilter,Scalar,997,988,20,977,8,9,17,1,4,3
+Non-LVH,1.0,Sokolow-Lyon,Noisy,Noisy,997,988,20,977,2,2,4,0,0,0
+Non-LVH,1.0,Sokolow-Lyon,Vanilla L,Scalar-gated,997,988,20,977,14,1,15,-13,1,0
+Non-LVH,1.0,Sokolow-Lyon,Vanilla L,Phase-locked,997,988,20,977,3,3,6,0,12,2
+Non-LVH,1.0,Sokolow-Lyon,Vanilla L,QRS-gated,997,988,20,977,9,1,10,-8,6,0
+Non-LVH,1.0,Sokolow-Lyon,Vanilla NL,Scalar-gated,997,988,20,977,5,10,15,5,2,2
+Non-LVH,1.0,Sokolow-Lyon,Vanilla NL,Phase-locked,997,988,20,977,0,3,3,3,15,3
+Non-LVH,1.0,Sokolow-Lyon,Vanilla NL,QRS-gated,997,988,20,977,4,15,19,11,3,7
+Non-LVH,1.0,Sokolow-Lyon,LANL,Scalar-gated,997,988,20,977,2,16,18,14,6,7
+Non-LVH,1.0,Sokolow-Lyon,LANL,Phase-locked,997,988,20,977,0,3,3,3,15,1
+Non-LVH,1.0,Sokolow-Lyon,LANL,QRS-gated,997,988,20,977,2,16,18,14,6,7
+Non-LVH,1.0,Sokolow-Lyon,DeepFilter,Scalar-gated,997,988,20,977,9,9,18,0,3,3
+Non-LVH,1.0,Sokolow-Lyon,DeepFilter,Phase-locked,997,988,20,977,1,3,4,2,15,1
+Non-LVH,1.0,Sokolow-Lyon,DeepFilter,QRS-gated,997,988,20,977,7,13,20,6,5,7
+Non-LVH,1.0,Cornell,Zero-phase FIR (0.67 Hz),Uncorrected,997,988,83,914,2,2,4,0,0,0
+Non-LVH,1.0,Cornell,Vanilla L,Uncorrected,997,988,83,914,53,3,56,-50,0,0
+Non-LVH,1.0,Cornell,Vanilla L,Global,997,988,83,914,47,4,51,-43,8,3
+Non-LVH,1.0,Cornell,Vanilla NL,Uncorrected,997,988,83,914,25,14,39,-11,0,0
+Non-LVH,1.0,Cornell,Vanilla NL,Global,997,988,83,914,19,16,35,-3,6,2
+Non-LVH,1.0,Cornell,LANL,Uncorrected,997,988,83,914,22,18,40,-4,0,0
+Non-LVH,1.0,Cornell,LANL,Global,997,988,83,914,10,25,35,15,13,8
+Non-LVH,1.0,Cornell,DeepFilter,Uncorrected,997,988,83,914,30,14,44,-16,0,0
+Non-LVH,1.0,Cornell,DeepFilter,Global,997,988,83,914,19,20,39,1,11,6
+Non-LVH,1.0,Cornell,Vanilla L,Scalar,997,988,83,914,50,5,55,-45,3,2
+Non-LVH,1.0,Cornell,Vanilla NL,Scalar,997,988,83,914,23,16,39,-7,2,2
+Non-LVH,1.0,Cornell,LANL,Scalar,997,988,83,914,10,26,36,16,12,8
+Non-LVH,1.0,Cornell,DeepFilter,Scalar,997,988,83,914,20,19,39,-1,10,5
+Non-LVH,1.0,Cornell,Noisy,Noisy,997,988,83,914,2,3,5,1,0,0
+Non-LVH,1.0,Cornell,Vanilla L,Scalar-gated,997,988,83,914,51,5,56,-46,2,2
+Non-LVH,1.0,Cornell,Vanilla L,Phase-locked,997,988,83,914,2,1,3,-1,54,1
+Non-LVH,1.0,Cornell,Vanilla L,QRS-gated,997,988,83,914,48,4,52,-44,7,3
+Non-LVH,1.0,Cornell,Vanilla NL,Scalar-gated,997,988,83,914,23,16,39,-7,2,2
+Non-LVH,1.0,Cornell,Vanilla NL,Phase-locked,997,988,83,914,1,4,5,3,35,1
+Non-LVH,1.0,Cornell,Vanilla NL,QRS-gated,997,988,83,914,19,16,35,-3,6,2
+Non-LVH,1.0,Cornell,LANL,Scalar-gated,997,988,83,914,10,25,35,15,13,8
+Non-LVH,1.0,Cornell,LANL,Phase-locked,997,988,83,914,1,4,5,3,37,2
+Non-LVH,1.0,Cornell,LANL,QRS-gated,997,988,83,914,10,25,35,15,13,8
+Non-LVH,1.0,Cornell,DeepFilter,Scalar-gated,997,988,83,914,20,20,40,0,10,6
+Non-LVH,1.0,Cornell,DeepFilter,Phase-locked,997,988,83,914,1,2,3,1,43,2
+Non-LVH,1.0,Cornell,DeepFilter,QRS-gated,997,988,83,914,18,20,38,2,12,6
+Non-LVH,1.0,Low limb-lead voltage,Zero-phase FIR (0.67 Hz),Uncorrected,997,988,29,968,0,1,1,1,0,0
+Non-LVH,1.0,Low limb-lead voltage,Vanilla L,Uncorrected,997,988,29,968,0,19,19,19,0,0
+Non-LVH,1.0,Low limb-lead voltage,Vanilla L,Global,997,988,29,968,0,3,3,3,16,0
+Non-LVH,1.0,Low limb-lead voltage,Vanilla NL,Uncorrected,997,988,29,968,0,13,13,13,0,0
+Non-LVH,1.0,Low limb-lead voltage,Vanilla NL,Global,997,988,29,968,0,10,10,10,3,0
+Non-LVH,1.0,Low limb-lead voltage,LANL,Uncorrected,997,988,29,968,0,27,27,27,0,0
+Non-LVH,1.0,Low limb-lead voltage,LANL,Global,997,988,29,968,0,13,13,13,14,0
+Non-LVH,1.0,Low limb-lead voltage,DeepFilter,Uncorrected,997,988,29,968,0,14,14,14,0,0
+Non-LVH,1.0,Low limb-lead voltage,DeepFilter,Global,997,988,29,968,0,6,6,6,8,0
+Non-LVH,1.0,Low limb-lead voltage,Vanilla L,Scalar,997,988,29,968,0,10,10,10,9,0
+Non-LVH,1.0,Low limb-lead voltage,Vanilla NL,Scalar,997,988,29,968,0,11,11,11,2,0
+Non-LVH,1.0,Low limb-lead voltage,LANL,Scalar,997,988,29,968,0,17,17,17,10,0
+Non-LVH,1.0,Low limb-lead voltage,DeepFilter,Scalar,997,988,29,968,0,9,9,9,5,0
+Non-LVH,1.0,Low limb-lead voltage,Noisy,Noisy,997,988,29,968,1,1,2,0,0,0
+Non-LVH,1.0,Low limb-lead voltage,Vanilla L,Scalar-gated,997,988,29,968,0,10,10,10,9,0
+Non-LVH,1.0,Low limb-lead voltage,Vanilla L,Phase-locked,997,988,29,968,0,1,1,1,18,0
+Non-LVH,1.0,Low limb-lead voltage,Vanilla L,QRS-gated,997,988,29,968,0,3,3,3,16,0
+Non-LVH,1.0,Low limb-lead voltage,Vanilla NL,Scalar-gated,997,988,29,968,0,11,11,11,2,0
+Non-LVH,1.0,Low limb-lead voltage,Vanilla NL,Phase-locked,997,988,29,968,0,1,1,1,12,0
+Non-LVH,1.0,Low limb-lead voltage,Vanilla NL,QRS-gated,997,988,29,968,0,10,10,10,3,0
+Non-LVH,1.0,Low limb-lead voltage,LANL,Scalar-gated,997,988,29,968,0,17,17,17,10,0
+Non-LVH,1.0,Low limb-lead voltage,LANL,Phase-locked,997,988,29,968,0,1,1,1,26,0
+Non-LVH,1.0,Low limb-lead voltage,LANL,QRS-gated,997,988,29,968,0,13,13,13,14,0
+Non-LVH,1.0,Low limb-lead voltage,DeepFilter,Scalar-gated,997,988,29,968,0,9,9,9,5,0
+Non-LVH,1.0,Low limb-lead voltage,DeepFilter,Phase-locked,997,988,29,968,0,1,1,1,13,0
+Non-LVH,1.0,Low limb-lead voltage,DeepFilter,QRS-gated,997,988,29,968,0,6,6,6,8,0

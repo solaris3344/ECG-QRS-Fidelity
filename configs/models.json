@@ -1,0 +1,33 @@
+{
+  "deepfilter_and_baselines": {
+    "upstream": "https://github.com/fperdigon/DeepFilter",
+    "upstream_checkout": "cbe65b0e7a6cfa1c8ef6df99bcdb0c1e368e7d2c",
+    "license": "MIT",
+    "adapter": "src/zoo.py in the external research archive",
+    "input_shape": [
+      512,
+      1
+    ],
+    "architectures": {
+      "DRNN": "DRRN_denoising",
+      "FCN-DAE": "FCN_DAE",
+      "Vanilla L": "deep_filter_vanilla_linear",
+      "Vanilla NL": "deep_filter_vanilla_Nlinear",
+      "LANL": "deep_filter_I_LANL",
+      "DeepFilter": "deep_filter_model_I_LANL_dilated"
+    }
+  },
+  "descod": {
+    "upstream": "https://github.com/HuayuLiArizona/Score-based-ECG-Denoising",
+    "upstream_checkout": "f32cd5a47bd99e6064a894711af49366e627b748",
+    "license": "Research use only; no commercial grant",
+    "architecture": "DDPM(ConditionalModel(feats=80))",
+    "beta_start": 0.0001,
+    "beta_end": 0.5,
+    "steps": 50,
+    "schedule": "quad",
+    "ensemble_size": 10,
+    "benchmark_seed": 1001,
+    "clean_control_base_seed": 20261211
+  }
+}

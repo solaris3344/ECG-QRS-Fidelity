@@ -1,0 +1,24 @@
+{
+  "repository_fir_taps_at_both_stages": 2009,
+  "repository_fir_kaiser_beta": 0.0,
+  "repository_fir_cutoffs_hz": [
+    0.67,
+    150.0
+  ],
+  "repository_iir_order_at_both_stages": 4,
+  "repository_iir_cutoffs_hz": [
+    0.67,
+    150.0
+  ],
+  "zero_phase_fir_taps": 1441,
+  "zero_phase_fir_cutoff_hz": 0.67,
+  "zero_phase_fir_padding": "reflect 1441 before forward and backward passes",
+  "repository_fir_padding": "reverse prefix and constant suffix before SciPy odd filtfilt extension if length < 3*taps",
+  "same_reference_per_setting": true,
+  "native_vs_continuous_reference_note": "Different archived segments and noise realizations; all methods share clean reference and input per setting.",
+  "native_fft_delta_hz": 0.703125,
+  "continuous_fft_delta_hz": 0.1,
+  "native_baseline_below_point_five_hz_is_dc_only": true,
+  "comparison_ssd": "sum of radians-free squared mV errors over the full selected signal; counts differ between settings",
+  "alignment_used_for_diagnostics_only": true
+}

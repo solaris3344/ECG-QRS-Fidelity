@@ -1,7 +1,10 @@
 cff-version: 1.2.0
-message: "Pre-release citation. The manuscript author list, version and persistent URL await author confirmation."
+message: "If you use this software, please cite the repository using this metadata."
 title: "ECG-QRS-Fidelity"
 type: software
 authors:
-  - name: "ECG-QRS-Fidelity"
+  - name: "ECG-QRS-Fidelity contributors"
+repository-code: "https://github.com/solaris3344/ECG-QRS-Fidelity"
+url: "https://github.com/solaris3344/ECG-QRS-Fidelity"
+license: MIT
 abstract: "Reproduction package for Frequency-Dependent QRS Attenuation in Deep ECG Baseline Wander Removal: Effects on Voltage Criteria and Inverse-Response Correction."

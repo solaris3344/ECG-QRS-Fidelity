@@ -26,5 +26,3 @@ __pycache__/
 *.key
 .env
 .env.*
-
-/RELEASE_REPORT_TR.md

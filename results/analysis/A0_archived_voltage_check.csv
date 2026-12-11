@@ -1,0 +1,53 @@
+cohort,noise,model,variant,records,max_abs_voltage_difference_mv,voltage_threshold_changes,source_for_reused_states
+LVH,0.5,Zero-phase FIR (0.67 Hz),Uncorrected,1720,0.0,0,archived
+LVH,0.5,Vanilla L,Uncorrected,1720,0.0,0,archived
+LVH,0.5,Vanilla L,Scalar,1720,1.7763568394002505e-15,0,archived
+LVH,0.5,Vanilla L,Global,1720,0.0,0,archived
+LVH,0.5,Vanilla NL,Uncorrected,1720,0.0,0,archived
+LVH,0.5,Vanilla NL,Scalar,1720,2.6645352591003757e-15,0,archived
+LVH,0.5,Vanilla NL,Global,1720,0.0,0,archived
+LVH,0.5,LANL,Uncorrected,1720,0.0,0,archived
+LVH,0.5,LANL,Scalar,1720,2.6645352591003757e-15,0,archived
+LVH,0.5,LANL,Global,1720,0.0,0,archived
+LVH,0.5,DeepFilter,Uncorrected,1720,0.0,0,archived
+LVH,0.5,DeepFilter,Scalar,1720,2.6645352591003757e-15,0,archived
+LVH,0.5,DeepFilter,Global,1720,0.0,0,archived
+LVH,1.0,Zero-phase FIR (0.67 Hz),Uncorrected,1720,0.0,0,archived
+LVH,1.0,Vanilla L,Uncorrected,1720,9.177341347532675e-06,0,archived
+LVH,1.0,Vanilla L,Scalar,1720,9.571167810529246e-06,0,archived
+LVH,1.0,Vanilla L,Global,1720,7.484941547009072e-06,0,archived
+LVH,1.0,Vanilla NL,Uncorrected,1720,7.0578729112202865e-06,0,archived
+LVH,1.0,Vanilla NL,Scalar,1720,7.13619259595788e-06,0,archived
+LVH,1.0,Vanilla NL,Global,1720,1.4510006011159149e-05,0,archived
+LVH,1.0,LANL,Uncorrected,1720,3.578123592196114e-05,0,archived
+LVH,1.0,LANL,Scalar,1720,3.812370115552355e-05,0,archived
+LVH,1.0,LANL,Global,1720,4.144844946618598e-05,0,archived
+LVH,1.0,DeepFilter,Uncorrected,1720,4.834404875087017e-06,0,archived
+LVH,1.0,DeepFilter,Scalar,1720,5.06486996521005e-06,0,archived
+LVH,1.0,DeepFilter,Global,1720,5.093814402279406e-06,0,archived
+Non-LVH,0.5,Zero-phase FIR (0.67 Hz),Uncorrected,997,0.0,0,archived
+Non-LVH,0.5,Vanilla L,Uncorrected,997,0.0,0,archived
+Non-LVH,0.5,Vanilla L,Scalar,997,1.3322676295501878e-15,0,archived
+Non-LVH,0.5,Vanilla L,Global,997,0.0,0,archived
+Non-LVH,0.5,Vanilla NL,Uncorrected,997,0.0,0,archived
+Non-LVH,0.5,Vanilla NL,Scalar,997,1.7763568394002505e-15,0,archived
+Non-LVH,0.5,Vanilla NL,Global,997,0.0,0,archived
+Non-LVH,0.5,LANL,Uncorrected,997,0.0,0,archived
+Non-LVH,0.5,LANL,Scalar,997,1.7763568394002505e-15,0,archived
+Non-LVH,0.5,LANL,Global,997,0.0,0,archived
+Non-LVH,0.5,DeepFilter,Uncorrected,997,0.0,0,archived
+Non-LVH,0.5,DeepFilter,Scalar,997,1.7763568394002505e-15,0,archived
+Non-LVH,0.5,DeepFilter,Global,997,0.0,0,archived
+Non-LVH,1.0,Zero-phase FIR (0.67 Hz),Uncorrected,997,0.0,0,archived
+Non-LVH,1.0,Vanilla L,Uncorrected,997,4.732715231936524e-06,0,archived
+Non-LVH,1.0,Vanilla L,Scalar,997,4.935809835182603e-06,0,archived
+Non-LVH,1.0,Vanilla L,Global,997,1.88678233525863e-06,0,archived
+Non-LVH,1.0,Vanilla NL,Uncorrected,997,3.792148706827092e-06,0,archived
+Non-LVH,1.0,Vanilla NL,Scalar,997,3.834229358012919e-06,0,archived
+Non-LVH,1.0,Vanilla NL,Global,997,5.002694012823383e-06,0,archived
+Non-LVH,1.0,LANL,Uncorrected,997,7.002962817637126e-06,0,archived
+Non-LVH,1.0,LANL,Scalar,997,7.46142090335411e-06,0,archived
+Non-LVH,1.0,LANL,Global,997,1.588243696781788e-05,0,archived
+Non-LVH,1.0,DeepFilter,Uncorrected,997,5.426963652466199e-06,0,archived
+Non-LVH,1.0,DeepFilter,Scalar,997,5.685677124223076e-06,0,archived
+Non-LVH,1.0,DeepFilter,Global,997,5.3406454902926725e-06,0,archived

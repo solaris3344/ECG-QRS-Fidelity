@@ -1,0 +1,8 @@
+Method,C_max / L,"k, uncorrected","k, corrected","abs H 25–40 Hz, uncorrected","abs H 25–40 Hz, corrected",SSD change (%),"Error ratio, uncorrected","Error ratio, corrected"
+DRNN,2 / 151,0.933,0.981,0.919,0.977,+1.2,1.89,1.98
+FCN-DAE,4 / 201,0.865,0.908,0.571,0.736,−0.3,4.10,2.96
+Vanilla L,3 / 101,0.933,0.998,0.447,0.754,+12.0,4.82,2.19
+Vanilla NL,2 / 201,0.961,0.984,0.727,0.820,+0.3,2.42,2.13
+Multibranch LANL,4 / 101,0.901,0.953,0.690,0.828,−0.4,3.16,2.00
+Multibranch LANLD (DeepFilter),4 / 101,0.901,0.950,0.659,0.849,−2.6,3.15,2.00
+DeScoD-ECG,2 / 101,0.956,0.965,0.726,0.766,−0.7,2.29,1.98

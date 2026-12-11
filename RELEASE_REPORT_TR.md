@@ -1,26 +1,18 @@
 # ECG-QRS-Fidelity · Paylaşım ve yeniden üretilebilirlik raporu
 
-Yerel Git deposu main dalında hazırlandı. Dosyalar inceleme için Git indeksine alındı. GitHub bağlantısı hesap düzeyinde doğrulandı. Yetkili sorguda ECG-QRS-Fidelity bulunmadı ve bu çalışmada uzak depo, commit veya push oluşturulmadı. Kamuya açma kararından önce yazarın dağıtım lisansını ve atıf künyesini onaylaması gerekiyor. Bu rapor yerel teslimin parçasıdır ve Git indeksinin dışındadır.
+Herkese açık depo [GitHub’da](https://github.com/solaris3344/ECG-QRS-Fidelity). Çalışmaya ait kod MIT lisansıyla dağıtılır. Toplu araştırma çıktıları kod lisansının kapsamı dışında kalır. DeepFilter ve DeScoD-ECG uygulamaları kendi lisanslarına tabidir ve bu depoda yer almaz.
 
-## Paylaşılacak dosyalar
+## Depo kapsamı
 
-- İngilizce README, kurulum bağımlılıkları, atıf taslağı, lisans durumu, Code Availability taslağı ve çalışma talimatları.
-- Nihai makalenin 37 CSV tablo/panel çıktısı, ölçüm ve güven aralığı CSV’leri, kalibrasyon katsayıları, tohumlar, 19 checkpoint için SHA-256 ve taşınabilir arşiv yolları.
-- Makaledeki 17 toplulaştırılmış bilimsel grafik, iş akışı şeması, yayıma esas figür kopyaları ve toplulaştırılmış grafik girdileri.
-- Tablo ve grafik üretimi, arşivle yeniden çalıştırma, kaynak doğrulama ve indise alınan dosyaların bütünlük denetimi için gerekli kodlar.
+- İngilizce README, kurulum bağımlılıkları, yazılım atıf kaydı, MIT lisansı ve Code Availability metni.
+- Nihai makaleye ait 37 tablo/panel CSV’si, toplu analiz çıktıları, dondurulmuş filtre katsayıları ve 19 checkpoint’in SHA-256 kaydı.
+- 17 toplu bilimsel grafik ve bunların yeniden çizim kodu. Şekil 1’in iş akışı şeması protokol adımlarından kodla çizilir.
+- Ham ECG, tekil tahminler, hasta ve kayıt listeleri, model ağırlıkları, parolalar ve yerel önbellekler paylaşım paketi dışındadır. Şekil 2 bireysel ECG çizimleri içerdiği için yalnızca yerel arşivden yeniden üretilebilir.
 
-## Paket dışında tutulanlar
+## Doğrulama
 
-- Ham ECG, kayıt seviyesinde tahmin ve dalga biçimleri, kişisel bilgiler, PTB-XL hasta/kayıt kimliği listeleri, erişim bilgileri ve parolalar.
-- Bireysel ECG çizgileri içeren Şekil 2 ve diğer örnek kayıt görselleri. Şekil 2 için güvenilen yerel arşivden özel yeniden üretim yolu belgelenmiş durumda.
-- DeepFilter ve DeScoD-ECG kaynak kopyaları, üçüncü taraf ve çalışmaya özgü ağırlıklar, yerel önbellekler, makale DOCX’leri ve eski/başarısız deney kodları. Arşivdeki destek modülleri yalnızca yerel yeniden çalıştırma sırasında harici bağımlılık olarak kullanılır.
-- DeepFilter’ın yukarı akış kaynak kodu MIT lisanslıdır. DeScoD-ECG’nin yukarı akış şartları araştırma amaçlı kullanıma izin verir ve ticari kullanım hakkı vermez. Araştırma paketinin kendi dağıtım lisansı seçimi yazar onayına bırakıldı.
+Tablo 4, 5, 8 ve Tablo 9’un üç paneli toplu kaynaklardan yeniden oluşturuldu ve nihai makaleyle hücre düzeyinde eşleşti. Otuz bir tablo/panel nihai CSV kopyası olarak korundu. Üç test geçti ve 17 toplu grafik ile iş akışı şeması yeniden üretildi. Ham sinyalden tam tekrar için özgün çalışma arşivi ve eşleşen checkpoint’ler gerekir.
 
-## Doğrulanan kapsam
+Yayımlama denetiminden sonra manifestte yalnızca veri bölmelerinin toplamları tutuldu. Tablo 4 için yayımlanan hasta-kümeli özet 15 toplu satırla sınırlandırıldı. Makale, kaynak analiz dosyaları ve sayısal bulgular korundu.
 
-- Yeni eğitim veya çıkarım yapılmadan, Python 3.13.13 ortamında üç test geçti. Tablo 4, 5, 8 ve Tablo 9’un üç paneli tam hassasiyetli toplu sonuçlardan yeniden oluşturuldu ve Word çıkışıyla hücre düzeyinde eşleşti. Kalan 31 CSV, dondurulmuş nihai tablo/panel kopyasıdır.
-- Çalıştırıcı 17 toplulaştırılmış grafiği PNG, TIFF ve PDF olarak yeniden çizdi. Şekil 1 hazır şemadan kopyalandı. Tarihsel figürlerde biçim küçük farklılıklar gösterebilir. Toplam uyuşmazlıkta ters filtre için 37/48 ve 35/48 sayımları toplu geçiş verilerinden tekrar doğrulandı.
-- Güvenilen yerel arşivle bağımlılık ve import kontrolü geçti. Ham sinyalden uçtan uca tekrar bu teslimde çalıştırılmadı. Tam tekrar, çalışma checkpoint’lerini, arşivlenmiş tahmin ve ölçüm önbelleklerini ve özgün hasta/kayıt seçimlerini gerektirir. Bu dosyalar hazırlanan GitHub paketinde yer almaz.
-- Yayım adayında sistem yolu, yaygın token ve özel anahtar biçimleri, hasta kimliği sütunları ve izin verilen dosya türleri tarandı. Dosya listesi ve sağlama değerleri manifests/release_sha256.json dosyasındadır.
-
-İngilizce Code Availability metni CODE_AVAILABILITY.md dosyasında. Doğrulanmış bir GitHub depo adresi oluştuğunda metne eklenebilir.
+Makalenin tam yazar listesi gönderim belgelerinde teyit edilene kadar CITATION.cff yalnızca yazılımın atıf bilgilerini kaydeder.

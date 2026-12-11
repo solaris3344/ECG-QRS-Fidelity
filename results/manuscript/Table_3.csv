@@ -1,0 +1,9 @@
+Method,SSD,Error share in QRS windows (%),Concentration (fold),SSD change with oracle (%)
+DRNN,7.23,33.9,3.3,"−16.5 [−19.2, −13.6]"
+FCN-DAE,6.47,42.4,4.2,"−23.8 [−28.1, −20.8]"
+Vanilla L,14.51,22.8,2.2,"−10.0 [−13.4, −6.3]"
+Vanilla NL,7.58,28.2,2.8,"−13.6 [−17.5, −8.9]"
+Multibranch LANL,6.51,26.4,2.6,"−15.9 [−20.7, −10.7]"
+Multibranch LANLD (DeepFilter),5.22,27.8,2.7,"−16.5 [−21.2, −11.4]"
+DeScoD-ECG,4.02,31.9,3.1,"−18.2 [−22.8, −13.0]"
+"FIR, 0.67 Hz, zero phase",49.60,8.6,0.8,"−2.1 [−2.2, −2.0]"

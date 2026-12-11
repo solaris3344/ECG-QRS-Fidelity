@@ -1,0 +1,190 @@
+[
+  {
+    "model": "DRNN",
+    "seed": 1,
+    "archive_weight_path": "models/zoo/DRNN_rel_s1.weights.h5",
+    "sha256": "c99d2d08b7d8151e122fcea9cb49b89b3c4dd887396a4137be05b4ed9274d74e",
+    "archive_prediction_path": "results/robust_v2/pred/DRNN_rel_s1.npz",
+    "epochs": 49,
+    "best_epoch": 47,
+    "best_val": 0.012740999460220337
+  },
+  {
+    "model": "DRNN",
+    "seed": 2,
+    "archive_weight_path": "models/zoo/DRNN_rel_s2.weights.h5",
+    "sha256": "6eb30f164dea7acd2bc4a5584d821ed1374d8b28943d53900cef0b2131c5a7f4",
+    "archive_prediction_path": "results/robust_v2/pred/DRNN_rel_s2.npz",
+    "epochs": 54,
+    "best_epoch": 52,
+    "best_val": 0.01280436385422945
+  },
+  {
+    "model": "DRNN",
+    "seed": 3,
+    "archive_weight_path": "models/zoo/DRNN_rel_s3.weights.h5",
+    "sha256": "32581c1d5b45c6b6ad38d552c03b2b524e3864323cfd61b7fc7a75a5c717356a",
+    "archive_prediction_path": "results/robust_v2/pred/DRNN_rel_s3.npz",
+    "epochs": 59,
+    "best_epoch": 59,
+    "best_val": 0.01790449023246765
+  },
+  {
+    "model": "FCN-DAE",
+    "seed": 1,
+    "archive_weight_path": "models/zoo/FCN_DAE_s1.weights.h5",
+    "sha256": "0ad6e591e5d30d7c1f491cc491c49572a8c2e32c0cfcede0219225c2908e2049",
+    "archive_prediction_path": "results/robust_v2/pred/FCN_DAE_s1.npz",
+    "epochs": 50,
+    "best_epoch": 50,
+    "best_val": 2.0187408924102783
+  },
+  {
+    "model": "FCN-DAE",
+    "seed": 2,
+    "archive_weight_path": "models/zoo/FCN_DAE_s2.weights.h5",
+    "sha256": "f34c6e8ff9f008e44c7f802fcaa8efbca9f416ca43a44a7b2376b36836d9f37d",
+    "archive_prediction_path": "results/robust_v2/pred/FCN_DAE_s2.npz",
+    "epochs": 45,
+    "best_epoch": 41,
+    "best_val": 2.1548194885253906
+  },
+  {
+    "model": "FCN-DAE",
+    "seed": 3,
+    "archive_weight_path": "models/zoo/FCN_DAE_s3.weights.h5",
+    "sha256": "c6dad1a112fa1b0b42116c51993284c87d572fad6418f68af074eeab4eb7b08b",
+    "archive_prediction_path": "results/robust_v2/pred/FCN_DAE_s3.npz",
+    "epochs": 37,
+    "best_epoch": 36,
+    "best_val": 2.2982094287872314
+  },
+  {
+    "model": "Vanilla L",
+    "seed": 1,
+    "archive_weight_path": "models/zoo/Vanilla_L_s1.weights.h5",
+    "sha256": "d52ee2c46f626dd1f0dd11958af109a26c3afb83a1bf2e972645bf494cd73af0",
+    "archive_prediction_path": "results/robust_v2/pred/Vanilla_L_s1.npz",
+    "epochs": 35,
+    "best_epoch": 34,
+    "best_val": 37.80597686767578
+  },
+  {
+    "model": "Vanilla L",
+    "seed": 2,
+    "archive_weight_path": "models/zoo/Vanilla_L_s2.weights.h5",
+    "sha256": "f8dd0c0d6ee9749b5d6ba575a1a5079419cd6316a78e56f6ad810e7004d83dc8",
+    "archive_prediction_path": "results/robust_v2/pred/Vanilla_L_s2.npz",
+    "epochs": 39,
+    "best_epoch": 39,
+    "best_val": 37.76018142700195
+  },
+  {
+    "model": "Vanilla L",
+    "seed": 3,
+    "archive_weight_path": "models/zoo/Vanilla_L_s3.weights.h5",
+    "sha256": "68dcdd9b881ead0b308e5c02648381a838d3c85346a541a953e350a53fac531c",
+    "archive_prediction_path": "results/robust_v2/pred/Vanilla_L_s3.npz",
+    "epochs": 32,
+    "best_epoch": 31,
+    "best_val": 37.75556564331055
+  },
+  {
+    "model": "Vanilla NL",
+    "seed": 1,
+    "archive_weight_path": "models/zoo/Vanilla_NL_s1.weights.h5",
+    "sha256": "6fdd5876ad30d1bf1606e5b6829315769facf4c0f0a6939aac94aeb56d8d9be3",
+    "archive_prediction_path": "results/robust_v2/pred/Vanilla_NL_s1.npz",
+    "epochs": 48,
+    "best_epoch": 45,
+    "best_val": 18.929147720336914
+  },
+  {
+    "model": "Vanilla NL",
+    "seed": 2,
+    "archive_weight_path": "models/zoo/Vanilla_NL_s2.weights.h5",
+    "sha256": "0cfb358fcc3c71908d60e3e9612f8edd47e38810af945cf0284d9c03443044ae",
+    "archive_prediction_path": "results/robust_v2/pred/Vanilla_NL_s2.npz",
+    "epochs": 45,
+    "best_epoch": 45,
+    "best_val": 18.824342727661133
+  },
+  {
+    "model": "Vanilla NL",
+    "seed": 3,
+    "archive_weight_path": "models/zoo/Vanilla_NL_s3.weights.h5",
+    "sha256": "73329b34a58e635799a68f3019beda4526fc60229b6be35c8a109a81a8d9fc7e",
+    "archive_prediction_path": "results/robust_v2/pred/Vanilla_NL_s3.npz",
+    "epochs": 45,
+    "best_epoch": 44,
+    "best_val": 19.2557430267334
+  },
+  {
+    "model": "LANL",
+    "seed": 1,
+    "archive_weight_path": "models/zoo/Multibranch_LANL_s1.weights.h5",
+    "sha256": "cd04f690a9bec0851841e186150160265d31c6a48f802c0a29e8991f61a5fde5",
+    "archive_prediction_path": "results/robust_v2/pred/Multibranch_LANL_s1.npz",
+    "epochs": 69,
+    "best_epoch": 64,
+    "best_val": 16.69333267211914
+  },
+  {
+    "model": "LANL",
+    "seed": 2,
+    "archive_weight_path": "models/zoo/Multibranch_LANL_s2.weights.h5",
+    "sha256": "8f741972b8452332716a413d99672f0b5749a977a87615c2cb41505208607406",
+    "archive_prediction_path": "results/robust_v2/pred/Multibranch_LANL_s2.npz",
+    "epochs": 46,
+    "best_epoch": 41,
+    "best_val": 18.472042083740234
+  },
+  {
+    "model": "LANL",
+    "seed": 3,
+    "archive_weight_path": "models/zoo/Multibranch_LANL_s3.weights.h5",
+    "sha256": "c8bc9f06dbe3c138128e0fa89472da038189161943fd8d1ef857ae80c4871a4f",
+    "archive_prediction_path": "results/robust_v2/pred/Multibranch_LANL_s3.npz",
+    "epochs": 60,
+    "best_epoch": 59,
+    "best_val": 17.21609878540039
+  },
+  {
+    "model": "DeepFilter",
+    "seed": 1,
+    "archive_weight_path": "models/robust/B0o_s1.weights.h5",
+    "sha256": "7c54345695743f5367d7643a8d380e5cb62e7ccfd0e8af57b9fff7df3283e5db",
+    "archive_prediction_path": "results/robust_v2/pred/Multibranch_LANLD_s1.npz",
+    "epochs": 39,
+    "best_epoch": 31,
+    "best_val": 14.022574424743652
+  },
+  {
+    "model": "DeepFilter",
+    "seed": 2,
+    "archive_weight_path": "models/robust/B0o_s2.weights.h5",
+    "sha256": "a9b96e40f46b6f7ab17aea7fc0d775aa7b6a72b8effec337b7bacf7969738db4",
+    "archive_prediction_path": "results/robust_v2/pred/Multibranch_LANLD_s2.npz",
+    "epochs": 39,
+    "best_epoch": 29,
+    "best_val": 12.547547340393066
+  },
+  {
+    "model": "DeepFilter",
+    "seed": 3,
+    "archive_weight_path": "models/robust/B0o_s3.weights.h5",
+    "sha256": "7c25f258247e4ccbb63d534968325d534cc2a9791fdfa002397e2659e7dd0038",
+    "archive_prediction_path": "results/robust_v2/pred/Multibranch_LANLD_s3.npz",
+    "epochs": 39,
+    "best_epoch": 29,
+    "best_val": 12.952088356018066
+  },
+  {
+    "model": "DeScoD-ECG",
+    "seed": 1,
+    "archive_weight_path": "models/stageC/DeScoD_s1/model.pth",
+    "sha256": "eb196ef36b1c5f6f8223dace0c4acd0ee85632ece79ed834846edc1f036c89cc",
+    "archive_prediction_path": "results/robust_v2/pred/DeScoD-ECG_s1.npz",
+    "epochs": 400
+  }
+]
