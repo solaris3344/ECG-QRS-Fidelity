@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Pre-release citation. The manuscript author list, version and persistent URL await author confirmation."
+title: "ECG-QRS-Fidelity"
+type: software
+authors:
+  - name: "ECG-QRS-Fidelity"
+abstract: "Reproduction package for Frequency-Dependent QRS Attenuation in Deep ECG Baseline Wander Removal: Effects on Voltage Criteria and Inverse-Response Correction."

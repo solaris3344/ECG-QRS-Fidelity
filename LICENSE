@@ -1,0 +1,18 @@
+ECG-QRS-Fidelity — prepublication rights notice
+
+This local candidate package has not been released under an open-source
+license. A distribution license for study-authored code, aggregate results
+and figures is pending approval by the relevant rights holders. This notice
+does not grant permission to redistribute or relicense those materials.
+
+External implementations, datasets and model checkpoints are governed by
+their own original terms.
+
+DeepFilter: upstream MIT license.
+https://github.com/fperdigon/DeepFilter#license
+
+DeScoD-ECG: University of Arizona research-use-only terms. The upstream
+license does not grant commercial use.
+https://github.com/HuayuLiArizona/Score-based-ECG-Denoising/blob/main/LICENSE.txt
+
+No third-party implementation or checkpoint is distributed in this package.
