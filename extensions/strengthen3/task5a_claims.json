@@ -1,0 +1,25 @@
+{
+ "cornell_distance": {
+  "reference_positive": 551,
+  "lost": 172,
+  "near_positive": 158,
+  "lost_near": 132,
+  "share_of_changes_within_0p3": 0.7674418604651163,
+  "rate_within_0p3": 0.8354430379746836,
+  "rate_beyond": 0.10178117048346055
+ },
+ "native_ssd": {
+  "Multibranch LANLD": {
+   "windows": 13316,
+   "ssd_clean_input": 1.8628754352350845,
+   "ssd_original_noise_same_windows": 5.221721724532669,
+   "ssd_original_noise_all": 5.221721724532669
+  },
+  "FIR-0.67 s\u0131f\u0131r faz": {
+   "windows": 13316,
+   "ssd_clean_input": 1.8403553032444941,
+   "ssd_original_noise_same_windows": 49.599306489602164,
+   "ssd_original_noise_all": 49.599306489602164
+  }
+ }
+}

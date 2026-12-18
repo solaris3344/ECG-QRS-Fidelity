@@ -1,6 +1,7 @@
 """Download the headers of Georgia, Chapman-Shaoxing and Ningbo, then only the signals labelled LVH. Files are checked by SHA-256."""
 import hashlib
 import re
+import ssl
 import sys
 import threading
 import time
@@ -16,13 +17,29 @@ LVH = "164873001"
 local = threading.local()
 
 
+class SystemCA(requests.adapters.HTTPAdapter):
+    """Verify TLS against the operating system's certificate store (as curl does) instead of the bundled list."""
+    def init_poolmanager(self, *a, **k):
+        super().init_poolmanager(*a, ssl_context=ssl.create_default_context(), **k)
+
+    def build_connection_pool_key_attributes(self, request, verify, cert=None):
+        host, pool = super().build_connection_pool_key_attributes(request, verify, cert)
+        pool.pop("ca_certs", None)
+        return host, {**pool, "ssl_context": ssl.create_default_context()} if not hasattr(local, "ctx") else {**pool, "ssl_context": local.ctx}
+
+    def cert_verify(self, conn, url, verify, cert):
+        conn.cert_reqs = "CERT_REQUIRED"
+
+
 def get(item):
     name, digest = item
     path = DEST / name
     if path.exists() and hashlib.sha256(path.read_bytes()).hexdigest() == digest:
         return True
     if not hasattr(local, "s"):
+        local.ctx = ssl.create_default_context()
         local.s = requests.Session()
+        local.s.mount("https://", SystemCA())
     for k in range(6):
         try:
             r = local.s.get(BASE + name, timeout=60)
@@ -32,8 +49,9 @@ def get(item):
                 return True
             if r.status_code in (403, 404):
                 return False
-        except requests.RequestException:
-            pass
+        except requests.RequestException as e:
+            if k == 5:
+                print("gave up", name, type(e).__name__, flush=True)
         time.sleep(2 ** k)
     return False
 
