@@ -81,7 +81,9 @@ def check(i, rows, before):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int)
-    ap.add_argument("--workers", type=int, default=6)
+    ap.add_argument("--workers", type=int, default=2)
+    ap.add_argument("--shard", type=int, default=0)
+    ap.add_argument("--shards", type=int, default=1)
     opt = ap.parse_args()
     sys.path.insert(0, str(old.WORK / "deps"))
     import neurokit2 as nk
@@ -93,7 +95,7 @@ def main():
             cohort = cohort_for(label).set_index("ecg_id")
             for start in range(0, len(cohort), 60):
                 target = WORK / f"ptb2b_{label}_{start:04d}.pkl"
-                if target.exists() and not opt.limit:
+                if (start // 60) % opt.shards != opt.shard or (target.exists() and not opt.limit):
                     continue
                 before = load(WORK / f"ptb_{label}_{start:04d}.pkl")
                 ids = list(before)[:opt.limit]
