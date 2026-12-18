@@ -1,0 +1,32 @@
+{
+ "met": false,
+ "part1": {
+  "rule": "PTB-XL LVH a=0.5, DeepFilter x_lp minus FIR, Cornell D: upper 95% CI < 1 pp",
+  "diff_pp": 2.0348837209302326,
+  "lo": 1.2223515715948778,
+  "hi": 2.949976414852491,
+  "met": false
+ },
+ "part2": {
+  "rule": "QT continuous a=0.5: baseline MSE or ST error of x_lp significantly below FIR (Holm over 2)",
+  "rows": [
+   {
+    "metric": "st_error_mv",
+    "diff": 0.018444448453048316,
+    "lo": 0.003928056957865946,
+    "hi": 0.03436720945172159,
+    "p": 0.018245438640339916,
+    "p_holm_k1": 0.03649087728067983
+   },
+   {
+    "metric": "baseline_mse",
+    "diff": -0.0011411108782900642,
+    "lo": -0.0028481292745642607,
+    "hi": 0.0003031803625746331,
+    "p": 0.1467133216695826,
+    "p_holm_k1": 0.1467133216695826
+   }
+  ],
+  "met": false
+ }
+}
