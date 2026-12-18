@@ -1,0 +1,5 @@
+{
+ "spline_d_ms": 100,
+ "best_classical": "FIR 0.67 Hz | plain",
+ "best_classical_with_lp": "Median | LP1"
+}

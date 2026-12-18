@@ -65,3 +65,10 @@ analysis and does not change the K2 verdict. The cohort without an LVH statement
 * To separate the model from its cutoff, x_lp is also computed for every model at both 1 and 2 Hz. These are
   diagnostics: the frozen fc, K1 and K2 are not changed by them.
 * Processed minus reference voltage components (SV1, RV5, RV6, RaVL, SV3) are stored for the same variants.
+
+## Note added after selection, before testing
+
+The rule selected **FIR 0.67 Hz** as the best classical method. Its PTB-XL ST contrasts with x_lp at a = 1.0 were already
+reported in Task 2 (all four models significantly lower). The primary K2 test is therefore not a new test: its outcome was
+known when this comparator was selected. The secondary comparator, **median filter + LP 1 Hz**, has not been run on any test
+data and carries the new information. Both will be reported side by side.
