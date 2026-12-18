@@ -1,0 +1,8 @@
+quantity,manuscript,recomputed,recomputed_rounded,match,n,disagreements,pos_to_neg,neg_to_pos,reference_positive,n_instances,seeds
+"PTB LVH a=0.5 Cornell D, DeepFilter uncorrected (%)",14.59,14.593023255813954,14.59,True,1720.0,251.0,172.0,79.0,551.0,,
+"PTB LVH a=0.5 Cornell D, DeepFilter scalar (%)",11.4,11.395348837209303,11.4,True,1720.0,196.0,109.0,87.0,551.0,,
+"PTB LVH a=0.5 Cornell D, DeepFilter inverse global (%)",10.52,10.523255813953488,10.52,True,1720.0,181.0,95.0,86.0,551.0,,
+"PTB LVH a=0.5 Cornell D, zero-phase FIR (%)",1.16,1.1627906976744187,1.16,True,1720.0,20.0,10.0,10.0,551.0,,
+"PTB LVH a=0.5 Cornell D, DeepFilter phase-locked (%)",1.4,1.3953488372093024,1.4,True,1720.0,24.0,9.0,15.0,551.0,,
+"QT continuous MSE <0.5 Hz, DeepFilter (mV^2)",0.00288,0.0028764493833498216,0.00288,True,,,,,,108.0,3.0
+"QT continuous MSE <0.5 Hz, zero-phase FIR (mV^2)",0.00421,0.00420597109618203,0.00421,True,,,,,,108.0,1.0
