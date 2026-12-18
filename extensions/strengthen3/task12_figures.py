@@ -62,7 +62,7 @@ def st_figure():
         ax.grid(alpha=.3, lw=.5)
     fig.supxlabel("Added wander amplitude a", fontsize=9)
     fig.supylabel("Absolute ST error (mV)", fontsize=9)
-    axes[0, 0].legend(fontsize=8, frameon=False)
+    fig.legend(*axes[0, 0].get_legend_handles_labels(), loc="outside upper center", ncols=4, fontsize=8, frameon=False)
     fig.savefig(FIGS / "task12_st_error_by_noise.png", dpi=300)
     plt.close(fig)
 
