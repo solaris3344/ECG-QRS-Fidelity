@@ -1,0 +1,97 @@
+hypothesis,model,group,n,variance_factor,assumption,power
+H2,Vanilla L,Chapman + Ningbo,634,1.0,PTB-XL difference,0.16431873196346686
+H2,Vanilla L,Chapman + Ningbo,634,1.0,no difference,0.4356039208250971
+H2,Vanilla L,Chapman + Ningbo,634,2.0,PTB-XL difference,0.0774686088420725
+H2,Vanilla L,Chapman + Ningbo,634,2.0,no difference,0.19872050623242066
+H2,Vanilla L,Georgia,1217,1.0,PTB-XL difference,0.3480444829975496
+H2,Vanilla L,Georgia,1217,1.0,no difference,0.7698030156518744
+H2,Vanilla L,Georgia,1217,2.0,PTB-XL difference,0.15678468031727583
+H2,Vanilla L,Georgia,1217,2.0,no difference,0.41699931139903235
+H2,Vanilla L,Combined,1851,1.0,PTB-XL difference,0.540191592305656
+H2,Vanilla L,Combined,1851,1.0,no difference,0.932286023722753
+H2,Vanilla L,Combined,1851,2.0,PTB-XL difference,0.25456200268176327
+H2,Vanilla L,Combined,1851,2.0,no difference,0.6270969889731801
+H3,Vanilla L,Chapman + Ningbo,634,1.0,PTB-XL difference,1.0
+H3,Vanilla L,Chapman + Ningbo,634,2.0,PTB-XL difference,1.0
+H3,Vanilla L,Georgia,1217,1.0,PTB-XL difference,1.0
+H3,Vanilla L,Georgia,1217,2.0,PTB-XL difference,1.0
+H3,Vanilla L,Combined,1851,1.0,PTB-XL difference,1.0
+H3,Vanilla L,Combined,1851,2.0,PTB-XL difference,1.0
+H2,Vanilla NL,Chapman + Ningbo,634,1.0,PTB-XL difference,0.6150045081498872
+H2,Vanilla NL,Chapman + Ningbo,634,1.0,no difference,0.6150045081498872
+H2,Vanilla NL,Chapman + Ningbo,634,2.0,PTB-XL difference,0.2998568105675536
+H2,Vanilla NL,Chapman + Ningbo,634,2.0,no difference,0.2998568105675536
+H2,Vanilla NL,Georgia,1217,1.0,PTB-XL difference,0.9143306534969545
+H2,Vanilla NL,Georgia,1217,1.0,no difference,0.9143306534969545
+H2,Vanilla NL,Georgia,1217,2.0,PTB-XL difference,0.5931676360271209
+H2,Vanilla NL,Georgia,1217,2.0,no difference,0.5931676360271209
+H2,Vanilla NL,Combined,1851,1.0,PTB-XL difference,0.9883854509750601
+H2,Vanilla NL,Combined,1851,1.0,no difference,0.9883854509750601
+H2,Vanilla NL,Combined,1851,2.0,PTB-XL difference,0.8087558652881637
+H2,Vanilla NL,Combined,1851,2.0,no difference,0.8087558652881637
+H3,Vanilla NL,Chapman + Ningbo,634,1.0,PTB-XL difference,1.0
+H3,Vanilla NL,Chapman + Ningbo,634,2.0,PTB-XL difference,1.0
+H3,Vanilla NL,Georgia,1217,1.0,PTB-XL difference,1.0
+H3,Vanilla NL,Georgia,1217,2.0,PTB-XL difference,1.0
+H3,Vanilla NL,Combined,1851,1.0,PTB-XL difference,1.0
+H3,Vanilla NL,Combined,1851,2.0,PTB-XL difference,1.0
+H2,LANL,Chapman + Ningbo,634,1.0,PTB-XL difference,0.7143427473828146
+H2,LANL,Chapman + Ningbo,634,1.0,no difference,0.6546018834334602
+H2,LANL,Chapman + Ningbo,634,2.0,PTB-XL difference,0.37022552619206706
+H2,LANL,Chapman + Ningbo,634,2.0,no difference,0.3262500345609146
+H2,LANL,Georgia,1217,1.0,PTB-XL difference,0.9596954370043111
+H2,LANL,Georgia,1217,1.0,no difference,0.9349779683675452
+H2,LANL,Georgia,1217,2.0,PTB-XL difference,0.6928234828787105
+H2,LANL,Georgia,1217,2.0,no difference,0.6326754976874244
+H2,LANL,Combined,1851,1.0,PTB-XL difference,0.9969032769678702
+H2,LANL,Combined,1851,1.0,no difference,0.9928516153220809
+H2,LANL,Combined,1851,2.0,PTB-XL difference,0.8857138834424702
+H2,LANL,Combined,1851,2.0,no difference,0.8415024599903616
+H3,LANL,Chapman + Ningbo,634,1.0,PTB-XL difference,1.0
+H3,LANL,Chapman + Ningbo,634,2.0,PTB-XL difference,1.0
+H3,LANL,Georgia,1217,1.0,PTB-XL difference,1.0
+H3,LANL,Georgia,1217,2.0,PTB-XL difference,1.0
+H3,LANL,Combined,1851,1.0,PTB-XL difference,1.0
+H3,LANL,Combined,1851,2.0,PTB-XL difference,1.0
+H2,DeepFilter,Chapman + Ningbo,634,1.0,PTB-XL difference,3.685117404482927e-05
+H2,DeepFilter,Chapman + Ningbo,634,1.0,no difference,0.13988622567971964
+H2,DeepFilter,Chapman + Ningbo,634,2.0,PTB-XL difference,0.00020424540215575773
+H2,DeepFilter,Chapman + Ningbo,634,2.0,no difference,0.06734980457411803
+H2,DeepFilter,Georgia,1217,1.0,PTB-XL difference,2.959844742744906e-06
+H2,DeepFilter,Georgia,1217,1.0,no difference,0.2964452803335421
+H2,DeepFilter,Georgia,1217,2.0,PTB-XL difference,4.173441226727301e-05
+H2,DeepFilter,Georgia,1217,2.0,no difference,0.133582049518223
+H2,DeepFilter,Combined,1851,1.0,PTB-XL difference,2.8203188247056226e-07
+H2,DeepFilter,Combined,1851,1.0,no difference,0.46941844608450134
+H2,DeepFilter,Combined,1851,2.0,PTB-XL difference,9.80395834679677e-06
+H2,DeepFilter,Combined,1851,2.0,no difference,0.215986888524473
+H3,DeepFilter,Chapman + Ningbo,634,1.0,PTB-XL difference,0.9999999989997794
+H3,DeepFilter,Chapman + Ningbo,634,2.0,PTB-XL difference,0.9998129427012431
+H3,DeepFilter,Georgia,1217,1.0,PTB-XL difference,1.0
+H3,DeepFilter,Georgia,1217,2.0,PTB-XL difference,0.9999999972290449
+H3,DeepFilter,Combined,1851,1.0,PTB-XL difference,1.0
+H3,DeepFilter,Combined,1851,2.0,PTB-XL difference,0.9999999999999939
+H1 (Cornell part),Vanilla L,Chapman + Ningbo,634,1.0,PTB-XL difference,0.9999999999999999
+H1 (Cornell part),Vanilla L,Chapman + Ningbo,634,2.0,PTB-XL difference,0.9999998246251509
+H1 (Cornell part),Vanilla L,Georgia,1217,1.0,PTB-XL difference,1.0
+H1 (Cornell part),Vanilla L,Georgia,1217,2.0,PTB-XL difference,0.9999999999999994
+H1 (Cornell part),Vanilla L,Combined,1851,1.0,PTB-XL difference,1.0
+H1 (Cornell part),Vanilla L,Combined,1851,2.0,PTB-XL difference,1.0
+H1 (Cornell part),Vanilla NL,Chapman + Ningbo,634,1.0,PTB-XL difference,0.9999991931682629
+H1 (Cornell part),Vanilla NL,Chapman + Ningbo,634,2.0,PTB-XL difference,0.9960948301994962
+H1 (Cornell part),Vanilla NL,Georgia,1217,1.0,PTB-XL difference,0.9999999999999861
+H1 (Cornell part),Vanilla NL,Georgia,1217,2.0,PTB-XL difference,0.9999983275748923
+H1 (Cornell part),Vanilla NL,Combined,1851,1.0,PTB-XL difference,1.0
+H1 (Cornell part),Vanilla NL,Combined,1851,2.0,PTB-XL difference,0.9999999998652624
+H1 (Cornell part),LANL,Chapman + Ningbo,634,1.0,PTB-XL difference,0.999999816562204
+H1 (Cornell part),LANL,Chapman + Ningbo,634,2.0,PTB-XL difference,0.9979106780471317
+H1 (Cornell part),LANL,Georgia,1217,1.0,PTB-XL difference,0.9999999999999994
+H1 (Cornell part),LANL,Georgia,1217,2.0,PTB-XL difference,0.9999995916286464
+H1 (Cornell part),LANL,Combined,1851,1.0,PTB-XL difference,1.0
+H1 (Cornell part),LANL,Combined,1851,2.0,PTB-XL difference,0.9999999999867024
+H1 (Cornell part),DeepFilter,Chapman + Ningbo,634,1.0,PTB-XL difference,0.9999999995841143
+H1 (Cornell part),DeepFilter,Chapman + Ningbo,634,2.0,PTB-XL difference,0.9998464201217172
+H1 (Cornell part),DeepFilter,Georgia,1217,1.0,PTB-XL difference,1.0
+H1 (Cornell part),DeepFilter,Georgia,1217,2.0,PTB-XL difference,0.9999999987638621
+H1 (Cornell part),DeepFilter,Combined,1851,1.0,PTB-XL difference,1.0
+H1 (Cornell part),DeepFilter,Combined,1851,2.0,PTB-XL difference,0.999999999999999
