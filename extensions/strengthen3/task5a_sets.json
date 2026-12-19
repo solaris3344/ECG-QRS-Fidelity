@@ -1,0 +1,34 @@
+[
+ {
+  "set": "Georgia",
+  "n": 1217,
+  "reference_positive": {
+   "Cornell": 365,
+   "Sokolow-Lyon": 413
+  }
+ },
+ {
+  "set": "Chapman + Ningbo",
+  "n": 634,
+  "reference_positive": {
+   "Cornell": 284,
+   "Sokolow-Lyon": 512
+  }
+ },
+ {
+  "set": "Combined",
+  "n": 1851,
+  "reference_positive": {
+   "Cornell": 649,
+   "Sokolow-Lyon": 925
+  }
+ },
+ {
+  "set": "Combined, reference without strong wander",
+  "n": 1785,
+  "reference_positive": {
+   "Cornell": 634,
+   "Sokolow-Lyon": 898
+  }
+ }
+]
