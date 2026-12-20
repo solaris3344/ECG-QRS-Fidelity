@@ -16,7 +16,7 @@ The study asks whether denoisers that reduce baseline wander preserve the QRS wa
 
 [extensions/strengthen3](extensions/strengthen3/README.md) holds the protocols, code, aggregate tables and figures for Sections 2.14–2.17 and 3.14–3.17 (Table 11, Figures 11 and 12). Its commit history shows the order of protocols and results.
 
-The root package covers Tables 1–9, Figures 1–9 and Supplementary Tables S1–S8 and Figures S1–S9. Its `Figure_10` belongs to an earlier manuscript version. The Wiener-type comparison (Table 10, Figure 10, Supplementary Tables S9–S12 and Figures S10–S11) is not part of this repository yet.
+The root package covers Tables 1–9, Figures 1–9 and Supplementary Tables S1–S8 and Figures S1–S9. Its `figures/published/Figure_10` belongs to an earlier manuscript version. [extensions/wiener_calibration](extensions/wiener_calibration/README.md) covers the Wiener-type comparison, oracle alignment and independent calibration (Table 10, Figure 10, Supplementary Tables S9–S12 and Figures S10–S11).
 
 ## Install and run from aggregate results
 

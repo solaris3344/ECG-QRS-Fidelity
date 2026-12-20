@@ -1,0 +1,10 @@
+Method,Data set,Outcome,Point counts QT/independent/tie,Holm QT/independent
+Scalar,QTDB,25-40 Hz loss,4/4/0,3/4
+Scalar,PTB-XL,25-40 Hz loss,8/8/0,0/0
+Scalar,PTB-XL,Voltage disagreement,16/23/9,2/2
+Inverse,QTDB,25-40 Hz loss,1/7/0,0/2
+Inverse,PTB-XL,25-40 Hz loss,12/4/0,0/0
+Inverse,PTB-XL,Voltage disagreement,19/20/9,0/3
+Wiener zero-phase,QTDB,25-40 Hz loss,0/8/0,0/6
+Wiener zero-phase,PTB-XL,25-40 Hz loss,0/16/0,0/0
+Wiener zero-phase,PTB-XL,Voltage disagreement,14/21/13,2/4

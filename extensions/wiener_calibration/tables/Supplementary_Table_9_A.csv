@@ -1,0 +1,15 @@
+Model,FIR design,Cap / taps,lambda,Median k,SSD change (%),Peak realised gain
+DRNN (b),Symmetric,2 / 151,0.000,0.965,-0.95,1.024
+DRNN (b),Phase-containing,2 / 151,0.000,0.965,-1.31,1.024
+FCN-DAE,Symmetric,4 / 201,0.000,0.968,-0.74,1.291
+FCN-DAE,Phase-containing,4 / 201,0.000,0.968,-0.71,1.292
+Vanilla L,Symmetric,3 / 101,0.000,0.986,6.65,2.969
+Vanilla L,Phase-containing,3 / 101,0.000,0.988,6.81,2.969
+Vanilla NL,Symmetric,2 / 201,0.000,0.981,-0.27,1.006
+Vanilla NL,Phase-containing,2 / 201,0.000,0.982,-0.25,1.007
+Multibranch LANL,Symmetric,4 / 101,0.000,0.976,0.15,1.050
+Multibranch LANL,Phase-containing,4 / 101,0.000,0.976,0.17,1.050
+Multibranch LANLD,Symmetric,4 / 101,0.000,0.982,-0.18,1.460
+Multibranch LANLD,Phase-containing,4 / 101,0.000,0.982,-0.23,1.462
+DeScoD-ECG,Symmetric,2 / 101,0.000,0.994,0.00,1.023
+DeScoD-ECG,Phase-containing,2 / 101,0.000,0.994,0.00,1.024
