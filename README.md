@@ -1,6 +1,6 @@
 # ECG-QRS-Fidelity
 
-Reproduction package for *Frequency-Dependent QRS Attenuation in Deep ECG Baseline Wander Removal: Effects on Voltage Criteria and Inverse-Response Correction*.
+Reproduction package for *Frequency-Dependent QRS Attenuation in Deep ECG Baseline Wander Removal and Its Effect on Voltage Criteria*.
 
 The study asks whether denoisers that reduce baseline wander preserve the QRS waveform and ECG voltage criteria. It evaluates seven frozen neural denoisers and three classical filters on QT Database signals, then evaluates voltage-criterion agreement with the clean reference in PTB-XL.
 
@@ -9,6 +9,14 @@ The study asks whether denoisers that reduce baseline wander preserve the QRS wa
 - On the matched QT native-window subset at zero added wander, median QRS gain across the deep models was **0.890–0.996**. Four of the seven record-cluster 95% confidence intervals were entirely below 1.
 - Amplitude scaling accounted for **30.8–56.2%** of normalized QRS error energy in the original native benchmark. This decomposition uses the original contaminated test inputs, separate from the clean-input control.
 - In PTB-XL, the global inverse response lowered total voltage-criterion disagreement in **37 of 48** conditions versus the original output and **35 of 48** versus scalar correction. The conditions reuse observations. The endpoint measures agreement with the clean ECG's voltage criterion.
+
+- In 1851 external ECGs, four uncorrected networks raised Cornell disagreement by **9.2–18.6 percentage points** over a 0.67 Hz FIR filter. Subtracting only the slow part of the noise estimate was non-inferior to that filter for the three networks with a 1 Hz cutoff, but not for DeepFilter with a 2 Hz cutoff.
+
+## Extension: classical comparators and external validation
+
+[extensions/strengthen3](extensions/strengthen3/README.md) holds the protocols, code, aggregate tables and figures for Sections 2.14–2.17 and 3.14–3.17 (Table 11, Figures 11 and 12). Its commit history shows the order of protocols and results.
+
+The root package covers Tables 1–9, Figures 1–9 and Supplementary Tables S1–S8 and Figures S1–S9. Its `figures/published/Figure_10` belongs to an earlier manuscript version. [extensions/wiener_calibration](extensions/wiener_calibration/README.md) covers the Wiener-type comparison, oracle alignment and independent calibration (Table 10, Figure 10, Supplementary Tables S9–S12 and Figures S10–S11).
 
 ## Install and run from aggregate results
 
@@ -45,6 +53,7 @@ The figures/published/ directory contains the retained manuscript versions of th
 | [QT Database 1.0.0](https://physionet.org/content/qtdb/1.0.0/) | ECG recordings and QRS annotations for the benchmark and the matched native-window control |
 | [MIT-BIH Noise Stress Test Database 1.0.0](https://physionet.org/content/nstdb/1.0.0/) | Recorded baseline wander and the fixed channel/half split |
 | [PTB-XL 1.0.3](https://physionet.org/content/ptb-xl/1.0.3/) | External voltage-criterion evaluation using 500 Hz records, resampled to 360 Hz |
+| [PhysioNet/CinC Challenge 2021 1.0.3](https://physionet.org/content/challenge-2021/1.0.3/) | External validation in LVH-labelled Georgia, Chapman-Shaoxing and Ningbo records |
 | [PTB-XL+ 1.0.1](https://physionet.org/content/ptb-xl-plus/1.0.1/) | Archived 12SL waveform-duration sensitivity context |
 
 [DeepFilter upstream](https://github.com/fperdigon/DeepFilter) and [DeScoD-ECG upstream](https://github.com/HuayuLiArizona/Score-based-ECG-Denoising) provide the reference implementations. To reproduce the manuscript’s inference, obtain the exact study checkpoints from the authors through an authorized channel and verify them against [the checkpoint inventory](configs/checkpoints.json). Upstream example checkpoints can differ from the frozen study checkpoints. The original architecture keys are in [model settings](configs/models.json). Each input checkpoint and its seed is identified by SHA-256. Third-party code and model checkpoints are external dependencies. See [licensing](LICENSE).

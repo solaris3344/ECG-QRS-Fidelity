@@ -1,0 +1,7 @@
+Outcome,QT point estimates Inv/W/tie,QT Holm Inv/W,PTB-XL point estimates Inv/W/tie,PTB-XL Holm Inv/W
+5-25 Hz loss,12/0/0,8/0,6/10/0,0/0
+25-40 Hz loss,12/0/0,8/0,16/0/0,0/0
+Mean absolute gain error,12/0/0,2/0,11/5/0,0/0
+Orthogonal residual energy,5/7/0,0/1,0/16/0,0/0
+Absolute ST error,2/10/0,0/3,0/16/0,0/0
+Total voltage disagreement,n/a,n/a,34/11/3,9/0

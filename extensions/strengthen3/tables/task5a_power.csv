@@ -1,0 +1,241 @@
+model,a,test,assumption,variance_factor,sample,power
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Georgia, 1232 ECGs",0.5635916738685125
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Georgia, 1232 / 1.31",0.45613315939982035
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Chapman + Ningbo, 647",0.33592607450042833
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,Georgia / 1.31 + Chapman + Ningbo,0.6717078201256121
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"SPH, 209",0.13857025235581855
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Georgia, 1232 ECGs",0.3224476433768164
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Georgia, 1232 / 1.31",0.25721043803437016
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Chapman + Ningbo, 647",0.19116919796850806
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,Georgia / 1.31 + Chapman + Ningbo,0.3975643637807188
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"SPH, 209",0.08971383182629072
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Georgia, 1232 ECGs",0.9024813477995821
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Georgia, 1232 / 1.31",0.8107802246658615
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Chapman + Ningbo, 647",0.6552157642753709
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,Georgia / 1.31 + Chapman + Ningbo,0.9584353937046173
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,"SPH, 209",0.26796462342468474
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Georgia, 1232 ECGs",0.633908597637636
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Georgia, 1232 / 1.31",0.5194375067884812
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Chapman + Ningbo, 647",0.38529130722393534
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,Georgia / 1.31 + Chapman + Ningbo,0.7425485547147315
+Vanilla L,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,"SPH, 209",0.15582989524509144
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Georgia, 1232 ECGs",0.6633555456334612
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Georgia, 1232 / 1.31",0.5469793359914487
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Chapman + Ningbo, 647",0.40746831644836545
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,Georgia / 1.31 + Chapman + Ningbo,0.7707432105436732
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"SPH, 209",0.16378106100685513
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Georgia, 1232 ECGs",0.39130601350258376
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Georgia, 1232 / 1.31",0.311855378447557
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Chapman + Ningbo, 647",0.2297813305792662
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,Georgia / 1.31 + Chapman + Ningbo,0.4801073116695067
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"SPH, 209",0.10269510855246367
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Georgia, 1232 ECGs",0.8735504862549087
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Georgia, 1232 / 1.31",0.7726882897127457
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Chapman + Ningbo, 647",0.613685681383149
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,Georgia / 1.31 + Chapman + Ningbo,0.9406035755884502
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,"SPH, 209",0.24768736655211282
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Georgia, 1232 ECGs",0.5926630133486711
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Georgia, 1232 / 1.31",0.4819198811809968
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Chapman + Ningbo, 647",0.3557843981668263
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,Georgia / 1.31 + Chapman + Ningbo,0.701572225866927
+Vanilla L,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,"SPH, 209",0.14544866753042818
+Vanilla L,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,"Georgia, 1232 ECGs",1.0
+Vanilla L,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,"Georgia, 1232 / 1.31",1.0
+Vanilla L,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,"Chapman + Ningbo, 647",1.0
+Vanilla L,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,Georgia / 1.31 + Chapman + Ningbo,1.0
+Vanilla L,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,"SPH, 209",1.0
+Vanilla L,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,"Georgia, 1232 ECGs",1.0
+Vanilla L,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,"Georgia, 1232 / 1.31",1.0
+Vanilla L,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,"Chapman + Ningbo, 647",1.0
+Vanilla L,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,Georgia / 1.31 + Chapman + Ningbo,1.0
+Vanilla L,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,"SPH, 209",0.9999999999884696
+Vanilla L,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,"Georgia, 1232 ECGs",0.999999824397869
+Vanilla L,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,"Georgia, 1232 / 1.31",0.9999815374578596
+Vanilla L,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,"Chapman + Ningbo, 647",0.9986660429344048
+Vanilla L,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,Georgia / 1.31 + Chapman + Ningbo,0.999999999509831
+Vanilla L,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,"SPH, 209",0.73532803971827
+Vanilla L,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,"Georgia, 1232 ECGs",0.997948972209273
+Vanilla L,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,"Georgia, 1232 / 1.31",0.9855887993907219
+Vanilla L,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,"Chapman + Ningbo, 647",0.9180867228609467
+Vanilla L,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,Georgia / 1.31 + Chapman + Ningbo,0.999835094976656
+Vanilla L,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,"SPH, 209",0.38713836586395844
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Georgia, 1232 ECGs",0.9731597692398963
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Georgia, 1232 / 1.31",0.9241555743837874
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Chapman + Ningbo, 647",0.8047160903185527
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,Georgia / 1.31 + Chapman + Ningbo,0.9928856372429923
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"SPH, 209",0.3601638110533556
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Georgia, 1232 ECGs",0.7853050246944391
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Georgia, 1232 / 1.31",0.6699018493547695
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Chapman + Ningbo, 647",0.513183954274232
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,Georgia / 1.31 + Chapman + Ningbo,0.8768467447578991
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"SPH, 209",0.20405641145175135
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Georgia, 1232 ECGs",0.9731597692398963
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Georgia, 1232 / 1.31",0.9241555743837874
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Chapman + Ningbo, 647",0.8047160903185527
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,Georgia / 1.31 + Chapman + Ningbo,0.9928856372429923
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,"SPH, 209",0.3601638110533556
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Georgia, 1232 ECGs",0.7853050246944391
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Georgia, 1232 / 1.31",0.6699018493547695
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Chapman + Ningbo, 647",0.513183954274232
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,Georgia / 1.31 + Chapman + Ningbo,0.8768467447578991
+Vanilla NL,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,"SPH, 209",0.20405641145175135
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Georgia, 1232 ECGs",0.5418469489734449
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Georgia, 1232 / 1.31",0.4371638939015704
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Chapman + Ningbo, 647",0.32151717417169673
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,Georgia / 1.31 + Chapman + Ningbo,0.6488652466171078
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"SPH, 209",0.1336253504034921
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Georgia, 1232 ECGs",0.3086249160315184
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Georgia, 1232 / 1.31",0.24638846281948995
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Chapman + Ningbo, 647",0.18358788353791228
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,Georgia / 1.31 + Chapman + Ningbo,0.38065443370673135
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"SPH, 209",0.08714685919993481
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Georgia, 1232 ECGs",0.8293045377591899
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Georgia, 1232 / 1.31",0.7191367585316331
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Chapman + Ningbo, 647",0.5595627221751278
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,Georgia / 1.31 + Chapman + Ningbo,0.9102321508940749
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,"SPH, 209",0.2233790185428775
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Georgia, 1232 ECGs",0.539310087690144
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Georgia, 1232 / 1.31",0.4349675433316319
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Chapman + Ningbo, 647",0.31985915814044524
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,Georgia / 1.31 + Chapman + Ningbo,0.6461729848107494
+Vanilla NL,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,"SPH, 209",0.13305856412862943
+Vanilla NL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,"Georgia, 1232 ECGs",1.0
+Vanilla NL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,"Georgia, 1232 / 1.31",1.0
+Vanilla NL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,"Chapman + Ningbo, 647",1.0
+Vanilla NL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,Georgia / 1.31 + Chapman + Ningbo,1.0
+Vanilla NL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,"SPH, 209",1.0
+Vanilla NL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,"Georgia, 1232 ECGs",1.0
+Vanilla NL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,"Georgia, 1232 / 1.31",1.0
+Vanilla NL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,"Chapman + Ningbo, 647",1.0
+Vanilla NL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,Georgia / 1.31 + Chapman + Ningbo,1.0
+Vanilla NL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,"SPH, 209",0.9999999999999999
+Vanilla NL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,"Georgia, 1232 ECGs",1.0
+Vanilla NL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,"Georgia, 1232 / 1.31",1.0
+Vanilla NL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,"Chapman + Ningbo, 647",1.0
+Vanilla NL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,Georgia / 1.31 + Chapman + Ningbo,1.0
+Vanilla NL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,"SPH, 209",0.9999999342070388
+Vanilla NL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,"Georgia, 1232 ECGs",1.0
+Vanilla NL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,"Georgia, 1232 / 1.31",1.0
+Vanilla NL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,"Chapman + Ningbo, 647",0.9999999999996372
+Vanilla NL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,Georgia / 1.31 + Chapman + Ningbo,1.0
+Vanilla NL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,"SPH, 209",0.9986482180555687
+LANL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Georgia, 1232 ECGs",0.9895831270183412
+LANL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Georgia, 1232 / 1.31",0.9613461775178659
+LANL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Chapman + Ningbo, 647",0.8718354143680407
+LANL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,Georgia / 1.31 + Chapman + Ningbo,0.998038137139642
+LANL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"SPH, 209",0.42040488688549843
+LANL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Georgia, 1232 ECGs",0.8554395748639282
+LANL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Georgia, 1232 / 1.31",0.7501819228768754
+LANL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Chapman + Ningbo, 647",0.5904038385379657
+LANL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,Georgia / 1.31 + Chapman + Ningbo,0.9285938381129376
+LANL,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"SPH, 209",0.23696848626135086
+LANL,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Georgia, 1232 ECGs",0.981067651425108
+LANL,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Georgia, 1232 / 1.31",0.940829356406442
+LANL,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Chapman + Ningbo, 647",0.8327403978989278
+LANL,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,Georgia / 1.31 + Chapman + Ningbo,0.9955785034887826
+LANL,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,"SPH, 209",0.3830378329182116
+LANL,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Georgia, 1232 ECGs",0.8143704192926178
+LANL,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Georgia, 1232 / 1.31",0.7020413303872627
+LANL,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Chapman + Ningbo, 647",0.5431346376912775
+LANL,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,Georgia / 1.31 + Chapman + Ningbo,0.8992326645649509
+LANL,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,"SPH, 209",0.21639307106641986
+LANL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Georgia, 1232 ECGs",0.7460548865005351
+LANL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Georgia, 1232 / 1.31",0.6284927053323891
+LANL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Chapman + Ningbo, 647",0.4761633166732728
+LANL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,Georgia / 1.31 + Chapman + Ningbo,0.8447236075787232
+LANL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"SPH, 209",0.18943381215296068
+LANL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Georgia, 1232 ECGs",0.4578442944606997
+LANL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Georgia, 1232 / 1.31",0.3660906390514793
+LANL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Chapman + Ningbo, 647",0.2688368037572389
+LANL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,Georgia / 1.31 + Chapman + Ningbo,0.5568511681507616
+LANL,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"SPH, 209",0.11578911567724004
+LANL,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Georgia, 1232 ECGs",0.8880245164782048
+LANL,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Georgia, 1232 / 1.31",0.7913768230922432
+LANL,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Chapman + Ningbo, 647",0.6336969500267328
+LANL,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,Georgia / 1.31 + Chapman + Ningbo,0.9497441878666606
+LANL,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,"SPH, 209",0.25725864779164265
+LANL,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Georgia, 1232 ECGs",0.612501471527607
+LANL,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Georgia, 1232 / 1.31",0.4998206227156064
+LANL,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Chapman + Ningbo, 647",0.3697674133183203
+LANL,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,Georgia / 1.31 + Chapman + Ningbo,0.7214910530758497
+LANL,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,"SPH, 209",0.15034227700744285
+LANL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,"Georgia, 1232 ECGs",1.0
+LANL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,"Georgia, 1232 / 1.31",1.0
+LANL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,"Chapman + Ningbo, 647",1.0
+LANL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,Georgia / 1.31 + Chapman + Ningbo,1.0
+LANL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,"SPH, 209",1.0
+LANL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,"Georgia, 1232 ECGs",1.0
+LANL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,"Georgia, 1232 / 1.31",1.0
+LANL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,"Chapman + Ningbo, 647",1.0
+LANL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,Georgia / 1.31 + Chapman + Ningbo,1.0
+LANL,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,"SPH, 209",1.0
+LANL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,"Georgia, 1232 ECGs",1.0
+LANL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,"Georgia, 1232 / 1.31",1.0
+LANL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,"Chapman + Ningbo, 647",1.0
+LANL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,Georgia / 1.31 + Chapman + Ningbo,1.0
+LANL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,"SPH, 209",0.9999999330019754
+LANL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,"Georgia, 1232 ECGs",1.0
+LANL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,"Georgia, 1232 / 1.31",1.0
+LANL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,"Chapman + Ningbo, 647",0.9999999999996261
+LANL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,Georgia / 1.31 + Chapman + Ningbo,1.0
+LANL,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,"SPH, 209",0.9986377367511954
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Georgia, 1232 ECGs",3.114314529342246e-05
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Georgia, 1232 / 1.31",9.077058791777651e-05
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Chapman + Ningbo, 647",0.0002895471952838281
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,Georgia / 1.31 + Chapman + Ningbo,9.415265666970906e-06
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"SPH, 209",0.0025405512168239527
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Georgia, 1232 ECGs",0.00033045726164338473
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Georgia, 1232 / 1.31",0.0006386109687665173
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Chapman + Ningbo, 647",0.0013175889327373983
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,Georgia / 1.31 + Chapman + Ningbo,0.000159542078222666
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"SPH, 209",0.0053053505369890204
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Georgia, 1232 ECGs",0.5060438247588575
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Georgia, 1232 / 1.31",0.4064695275419208
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Chapman + Ningbo, 647",0.2985287992049818
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,Georgia / 1.31 + Chapman + Ningbo,0.6103569973522962
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",no true difference,1.0,"SPH, 209",0.1258025556540081
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Georgia, 1232 ECGs",0.28659919068957973
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Georgia, 1232 / 1.31",0.2292293507789393
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Chapman + Ningbo, 647",0.1715996903111422
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,Georgia / 1.31 + Chapman + Ningbo,0.3534979404594888
+DeepFilter,0.5,"Cornell non-inferiority, 1 pp",no true difference,2.0,"SPH, 209",0.08306761501454257
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Georgia, 1232 ECGs",0.002920753695460004
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Georgia, 1232 / 1.31",0.003965423102380764
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"Chapman + Ningbo, 647",0.005586627722225762
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,Georgia / 1.31 + Chapman + Ningbo,0.0020951747800180306
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,1.0,"SPH, 209",0.011067050753087022
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Georgia, 1232 ECGs",0.005814053049498129
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Georgia, 1232 / 1.31",0.007114522549934426
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"Chapman + Ningbo, 647",0.008938526268841162
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,Georgia / 1.31 + Chapman + Ningbo,0.004677025823050051
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",PTB-XL estimate,2.0,"SPH, 209",0.01419112529695397
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Georgia, 1232 ECGs",0.419413331948698
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Georgia, 1232 / 1.31",0.33457278227382126
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,"Chapman + Ningbo, 647",0.2460376634902784
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,Georgia / 1.31 + Chapman + Ningbo,0.5129122394521722
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",no true difference,1.0,"SPH, 209",0.1081413943411148
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Georgia, 1232 ECGs",0.2364150786920844
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Georgia, 1232 / 1.31",0.19045475754684188
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,"Chapman + Ningbo, 647",0.1446062353424004
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,Georgia / 1.31 + Chapman + Ningbo,0.2907586352713507
+DeepFilter,1.0,"Cornell non-inferiority, 1 pp",no true difference,2.0,"SPH, 209",0.07375559582155261
+DeepFilter,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,"Georgia, 1232 ECGs",1.0
+DeepFilter,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,"Georgia, 1232 / 1.31",1.0
+DeepFilter,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,"Chapman + Ningbo, 647",0.9999999999999992
+DeepFilter,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,Georgia / 1.31 + Chapman + Ningbo,1.0
+DeepFilter,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,1.0,"SPH, 209",0.9997189019799232
+DeepFilter,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,"Georgia, 1232 ECGs",0.9999999999999938
+DeepFilter,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,"Georgia, 1232 / 1.31",0.9999999999274356
+DeepFilter,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,"Chapman + Ningbo, 647",0.9999995232989806
+DeepFilter,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,Georgia / 1.31 + Chapman + Ningbo,1.0
+DeepFilter,1.0,ST lower than FIR 0.67 Hz,PTB-XL estimate,2.0,"SPH, 209",0.9561270701468847
+DeepFilter,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,"Georgia, 1232 ECGs",0.0012355207893579403
+DeepFilter,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,"Georgia, 1232 / 1.31",0.0015411525903732076
+DeepFilter,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,"Chapman + Ningbo, 647",0.00198096309462643
+DeepFilter,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,Georgia / 1.31 + Chapman + Ningbo,0.0009745225237332712
+DeepFilter,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,1.0,"SPH, 209",0.003307247245882446
+DeepFilter,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,"Georgia, 1232 ECGs",0.002040203091230514
+DeepFilter,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,"Georgia, 1232 / 1.31",0.002370098109133924
+DeepFilter,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,"Chapman + Ningbo, 647",0.002812630995031402
+DeepFilter,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,Georgia / 1.31 + Chapman + Ningbo,0.0017384038145672478
+DeepFilter,1.0,ST lower than Median + LP 1 Hz,PTB-XL estimate,2.0,"SPH, 209",0.0040029774272325016

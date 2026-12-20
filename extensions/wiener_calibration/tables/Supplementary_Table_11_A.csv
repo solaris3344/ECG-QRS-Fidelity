@@ -1,0 +1,22 @@
+Data set,Endpoint,Symmetric point Inv/W/tie,Symmetric Holm Inv/W,Phase-containing point Inv/W/tie,Phase-containing Holm Inv/W
+QTDB,Gain deviation,12/0/0,3/0,12/0/0,3/0
+QTDB,5-25 Hz loss,12/0/0,8/0,12/0/0,8/0
+QTDB,25-40 Hz loss,12/0/0,8/0,12/0/0,8/0
+QTDB,Scaling energy,12/0/0,3/0,12/0/0,1/0
+QTDB,Orthogonal energy,5/7/0,0/1,5/7/0,0/1
+QTDB,Total QRS error,9/3/0,0/0,10/2/0,0/0
+QTDB,SSD,6/6/0,0/2,6/6/0,0/2
+QTDB,PRD,4/8/0,0/2,5/7/0,0/2
+QTDB,ST error,2/10/0,0/3,2/10/0,0/0
+QTDB,Outside-QRS energy,4/8/0,0/4,4/8/0,0/4
+PTB-XL,Gain deviation,12/4/0,0/0,12/4/0,0/0
+PTB-XL,5-25 Hz loss,6/10/0,0/0,6/10/0,0/0
+PTB-XL,25-40 Hz loss,16/0/0,0/0,16/0/0,0/0
+PTB-XL,Scaling energy,9/7/0,0/0,9/7/0,0/0
+PTB-XL,Orthogonal energy,0/16/0,0/0,2/14/0,0/0
+PTB-XL,Total QRS error,1/15/0,0/0,2/14/0,0/0
+PTB-XL,SSD,3/13/0,0/0,3/13/0,0/0
+PTB-XL,PRD,2/14/0,0/0,3/13/0,0/0
+PTB-XL,ST error,0/16/0,0/0,4/12/0,0/0
+PTB-XL,Outside-QRS energy,0/16/0,0/0,1/15/0,0/0
+PTB-XL,Voltage disagreement,34/11/3,9/0,31/12/5,5/0

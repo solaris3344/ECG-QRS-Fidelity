@@ -1,0 +1,83 @@
+{
+ "all_match": true,
+ "rows": [
+  {
+   "quantity": "PTB LVH a=0.5 Cornell D, DeepFilter uncorrected (%)",
+   "manuscript": 14.59,
+   "recomputed": 14.593023255813954,
+   "recomputed_rounded": 14.59,
+   "match": true,
+   "n": 1720,
+   "disagreements": 251,
+   "pos_to_neg": 172,
+   "neg_to_pos": 79,
+   "reference_positive": 551
+  },
+  {
+   "quantity": "PTB LVH a=0.5 Cornell D, DeepFilter scalar (%)",
+   "manuscript": 11.4,
+   "recomputed": 11.395348837209303,
+   "recomputed_rounded": 11.4,
+   "match": true,
+   "n": 1720,
+   "disagreements": 196,
+   "pos_to_neg": 109,
+   "neg_to_pos": 87,
+   "reference_positive": 551
+  },
+  {
+   "quantity": "PTB LVH a=0.5 Cornell D, DeepFilter inverse global (%)",
+   "manuscript": 10.52,
+   "recomputed": 10.523255813953488,
+   "recomputed_rounded": 10.52,
+   "match": true,
+   "n": 1720,
+   "disagreements": 181,
+   "pos_to_neg": 95,
+   "neg_to_pos": 86,
+   "reference_positive": 551
+  },
+  {
+   "quantity": "PTB LVH a=0.5 Cornell D, zero-phase FIR (%)",
+   "manuscript": 1.16,
+   "recomputed": 1.1627906976744187,
+   "recomputed_rounded": 1.16,
+   "match": true,
+   "n": 1720,
+   "disagreements": 20,
+   "pos_to_neg": 10,
+   "neg_to_pos": 10,
+   "reference_positive": 551
+  },
+  {
+   "quantity": "PTB LVH a=0.5 Cornell D, DeepFilter phase-locked (%)",
+   "manuscript": 1.4,
+   "recomputed": 1.3953488372093024,
+   "recomputed_rounded": 1.4,
+   "match": true,
+   "n": 1720,
+   "disagreements": 24,
+   "pos_to_neg": 9,
+   "neg_to_pos": 15,
+   "reference_positive": 551
+  },
+  {
+   "quantity": "QT continuous MSE <0.5 Hz, DeepFilter (mV^2)",
+   "manuscript": 0.00288,
+   "recomputed": 0.0028764493833498216,
+   "recomputed_rounded": 0.00288,
+   "match": true,
+   "n_instances": 108,
+   "seeds": 3
+  },
+  {
+   "quantity": "QT continuous MSE <0.5 Hz, zero-phase FIR (mV^2)",
+   "manuscript": 0.00421,
+   "recomputed": 0.00420597109618203,
+   "recomputed_rounded": 0.00421,
+   "match": true,
+   "n_instances": 108,
+   "seeds": 1
+  }
+ ]
+}

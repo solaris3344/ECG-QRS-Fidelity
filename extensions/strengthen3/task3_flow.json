@@ -1,0 +1,18 @@
+{
+ "labelled": 1229,
+ "patients": 1208,
+ "analysed": 1228,
+ "analysed_patients": 1207,
+ "excluded": {
+  "fewer than three usable beats": 1
+ },
+ "patients_also_in_lvh": 22,
+ "patients_also_in_non_lvh": 10,
+ "unparsed_labels": 19,
+ "II, V5: pairs": 2456,
+ "II, V5: median severity": 0.2215670620392123,
+ "II, V5: upper-third cut": 0.35111228777843684,
+ "labelled leads: pairs": 3425,
+ "labelled leads: median severity": 0.6635638192712237,
+ "labelled leads: upper-third cut": 1.0308732180857714
+}

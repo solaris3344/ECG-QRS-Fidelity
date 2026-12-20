@@ -1,0 +1,68 @@
+{
+ "candidates": {
+  "chapman_shaoxing": 15,
+  "georgia": 1232,
+  "ningbo": 632
+ },
+ "reasons": [
+  {
+   "group": "Chapman + Ningbo",
+   "reason": "constant lead",
+   "n": 6
+  },
+  {
+   "group": "Chapman + Ningbo",
+   "reason": "fewer than three detected R peaks",
+   "n": 3
+  },
+  {
+   "group": "Chapman + Ningbo",
+   "reason": "non-finite signal",
+   "n": 2
+  },
+  {
+   "group": "Chapman + Ningbo",
+   "reason": "sex unknown",
+   "n": 2
+  },
+  {
+   "group": "Georgia",
+   "reason": "duplicate within the external data",
+   "n": 7
+  },
+  {
+   "group": "Georgia",
+   "reason": "non-finite signal",
+   "n": 1
+  },
+  {
+   "group": "Georgia",
+   "reason": "not 500 Hz and 5000 samples",
+   "n": 7
+  }
+ ],
+ "included": {
+  "Chapman + Ningbo": 634,
+  "Georgia": 1217,
+  "Combined": 1851
+ },
+ "included_by_source": {
+  "chapman_shaoxing": 15,
+  "georgia": 1217,
+  "ningbo": 619
+ },
+ "strong_own_wander": {
+  "Chapman + Ningbo": 23,
+  "Georgia": 43
+ },
+ "median_severity": {
+  "Chapman + Ningbo": 0.07403601927640924,
+  "Georgia": 0.08214683224735927
+ },
+ "women_pct": {
+  "Chapman + Ningbo": 43.8,
+  "Georgia": 43.8
+ },
+ "lead_II_hits_checked": 22,
+ "duplicates": 7
+}

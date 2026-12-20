@@ -1,0 +1,75 @@
+{
+ "rule": "median k in [0.99, 1.01] on QT continuous development cases; lowest mean ST error among eligible",
+ "candidates": [
+  0.67,
+  1.0,
+  1.5,
+  2.0,
+  3.0
+ ],
+ "development": {
+  "instances": 63,
+  "records": 7,
+  "beats": 597
+ },
+ "selection": {
+  "Vanilla L": {
+   "selected_fc": 1.0,
+   "median_k": 0.9961939049428085,
+   "mean_st_error_mv": 0.05856949684108838,
+   "eligible": [
+    0.67,
+    1.0,
+    1.5
+   ]
+  },
+  "Vanilla NL": {
+   "selected_fc": 1.0,
+   "median_k": 0.9984651417512383,
+   "mean_st_error_mv": 0.054886031062589616,
+   "eligible": [
+    0.67,
+    1.0,
+    1.5,
+    2.0,
+    3.0
+   ]
+  },
+  "Multibranch LANL": {
+   "selected_fc": 1.0,
+   "median_k": 0.9981202453889612,
+   "mean_st_error_mv": 0.05547593040699811,
+   "eligible": [
+    0.67,
+    1.0,
+    1.5,
+    2.0,
+    3.0
+   ]
+  },
+  "Multibranch LANLD": {
+   "selected_fc": 2.0,
+   "median_k": 0.999268793743532,
+   "mean_st_error_mv": 0.05135530020279252,
+   "eligible": [
+    0.67,
+    1.0,
+    1.5,
+    2.0,
+    3.0
+   ]
+  },
+  "DeScoD-ECG": {
+   "selected_fc": 2.0,
+   "median_k": 1.0004143286793366,
+   "mean_st_error_mv": 0.05467135209461943,
+   "eligible": [
+    0.67,
+    1.0,
+    1.5,
+    2.0,
+    3.0
+   ]
+  }
+ }
+}
