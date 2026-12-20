@@ -1,7 +1,7 @@
 {
   ".gitattributes": "2a12c616c447b5bf26cf2169dc23f611e5a9df7f3236335d30d20b950be3fa14",
   ".gitignore": "1c750a0bbbc92e376f09c0fe4f77f9b4c0655bb30586b5ce0a86f4663cdc69c5",
-  "CITATION.cff": "23fb5c1867854ed3f1ed5a925dc7d91809b4813a65dfb8b27aaa303a194b59fa",
+  "CITATION.cff": "d35d9e0f7865749f631615647825daa90e4f195ad73bd1daf53f9fa22f3c139c",
   "CODE_AVAILABILITY.md": "5e835071df566251c85a37e411974eae5514c45de001c761750c58226ff8f439",
   "configs/checkpoints.json": "98f855508f3e8440f3365cd93ced81abb7e932a529754920275e774f6feb3965",
   "configs/experiment.json": "0605ddb2e7ca5750c8cb87ef42ff99af115ada7b546f255fae32a0fe339816db",
@@ -192,7 +192,7 @@
   "results/analysis/A8_literature_comparison.csv": "40f143270dd20ad913e17ccb59f42714477b4f976b1b52abcd7263083e9061b4",
   "results/analysis/PTB_Table_4_patient_summary.csv": "ce88b7424915c616c565775c1eb2d77903429949d5aaefa491ce89e04ce3220e",
   "results/analysis/PTB_voltage_component_intervals.json": "fcfa48394221b2a3c67fa3a226bce25209a45efd949f7d3c7640277858e39669",
-  "results/manuscript/Supplementary_Table_1.csv": "d59050d08255117ac3a0f34db70a2f303bf0bfbabec5d9cf645eefc408f42e89",
+  "results/manuscript/Supplementary_Table_1.csv": "f1a447c5dc00d4a37aa4e0ec6675fae5042200b43b475765e303d423a29ba31d",
   "results/manuscript/Supplementary_Table_2_A.csv": "b78ec3a962b81a31036e0ed8a1fd364187acfcf58c8de475eaf5a47a10e7aabe",
   "results/manuscript/Supplementary_Table_2_B.csv": "81810e945695f79ef0e7a92661ad5351d13f08f8e408dda173f09764f5982474",
   "results/manuscript/Supplementary_Table_3_A.csv": "9107ca2cf27237338d334e83c3b2f90cbf7e9f33d2d1d181b31e564ecf139baa",

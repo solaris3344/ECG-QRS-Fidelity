@@ -7,4 +7,4 @@ authors:
 repository-code: "https://github.com/solaris3344/ECG-QRS-Fidelity"
 url: "https://github.com/solaris3344/ECG-QRS-Fidelity"
 license: MIT
-abstract: "Reproduction package for Frequency-Dependent QRS Attenuation in Deep ECG Baseline Wander Removal: Effects on Voltage Criteria and Inverse-Response Correction."
+abstract: "Reproduction package for Frequency-Dependent QRS Attenuation in Deep ECG Baseline Wander Removal and Its Effect on Voltage Criteria."
